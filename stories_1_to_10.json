@@ -1,0 +1,4519 @@
+{
+  "metadata": {
+    "source_video_title": "اعطيني 100 ساعة وبخليك تتعلم الانجليزي من الصفر للاحتراف",
+    "source_channel": "دليلك للانجليزي",
+    "source_url": "https://www.youtube.com/watch?v=nSrjNHK6slw",
+    "method": "TPRS (Story + Instant Q&A)",
+    "batch": "Stories 1 to 10",
+    "total_stories": 10,
+    "note": "Between Story 6 and Story 7 (02:59:04 - 03:43:50) there is a student interview in the video, not a story."
+  },
+  "stories": [
+    {
+      "id": 1,
+      "level": "A0",
+      "title_en": "The Fire",
+      "title_ar": "الحريق",
+      "book_title": "The Obstacle Is the Way",
+      "book_author": "Ryan Holiday",
+      "video_start": "00:06:22",
+      "video_end": "00:33:02",
+      "words_practiced_in_video": 37,
+      "vocabulary": [
+        {
+          "word": "fire",
+          "translation_ar": "نار / حريق"
+        },
+        {
+          "word": "factory",
+          "translation_ar": "مصنع"
+        },
+        {
+          "word": "night",
+          "translation_ar": "ليل"
+        },
+        {
+          "word": "cold",
+          "translation_ar": "بارد"
+        },
+        {
+          "word": "father",
+          "translation_ar": "أب"
+        },
+        {
+          "word": "son",
+          "translation_ar": "ابن"
+        },
+        {
+          "word": "burn",
+          "translation_ar": "يحترق"
+        },
+        {
+          "word": "building",
+          "translation_ar": "مبنى"
+        },
+        {
+          "word": "tomorrow",
+          "translation_ar": "غداً"
+        },
+        {
+          "word": "smoke",
+          "translation_ar": "دخان"
+        }
+      ],
+      "sections": [
+        {
+          "section_id": 1,
+          "timestamp": "00:06:51",
+          "text_en": "A factory is on fire. The night is cold. The fire grows fast. It jumps from building to building. The sky is full of smoke.",
+          "translation_ar": "مصنع يشتعل بالنار. الليل بارد. الحريق يكبر بسرعة، وينتقل من مبنى إلى مبنى. السماء مليئة بالدخان.",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Is the night cold?",
+              "question_ar": "هل الليل بارد؟",
+              "answer_en": "Yes, the night is cold.",
+              "answer_ar": "نعم، الليل بارد."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Is a factory on fire or a house?",
+              "question_ar": "هل الذي يحترق مصنع أم منزل؟",
+              "answer_en": "A factory is on fire.",
+              "answer_ar": "مصنع هو الذي يحترق."
+            },
+            {
+              "type": "wh",
+              "question_en": "What is the sky full of?",
+              "question_ar": "بماذا السماء مليئة؟",
+              "answer_en": "The sky is full of smoke.",
+              "answer_ar": "السماء مليئة بالدخان."
+            }
+          ]
+        },
+        {
+          "section_id": 2,
+          "timestamp": "00:09:03",
+          "text_en": "This is Thomas Edison's factory in New Jersey. It is December 1914. Edison is 67 years old. He works here almost every day.",
+          "translation_ar": "هذا مصنع توماس إديسون في نيوجيرسي. إنه شهر ديسمبر عام 1914. عمر إديسون 67 عاماً، وهو يعمل هنا كل يوم تقريباً.",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Is this Thomas Edison's factory?",
+              "question_ar": "هل هذا مصنع توماس إديسون؟",
+              "answer_en": "Yes, this is Thomas Edison's factory in New Jersey.",
+              "answer_ar": "نعم، هذا مصنع توماس إديسون في نيوجيرسي."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Is the factory in New Jersey or in New York?",
+              "question_ar": "هل المصنع في نيوجيرسي أم في نيويورك؟",
+              "answer_en": "The factory is in New Jersey.",
+              "answer_ar": "المصنع في نيوجيرسي."
+            },
+            {
+              "type": "wh",
+              "question_en": "How old is Edison?",
+              "question_ar": "كم عمر إديسون؟",
+              "answer_en": "Edison is 67 years old.",
+              "answer_ar": "عمر إديسون 67 سنة."
+            }
+          ]
+        },
+        {
+          "section_id": 3,
+          "timestamp": "00:11:13",
+          "text_en": "His machines and his tools, years of work, are here. People say these buildings cannot burn. They are wrong.",
+          "translation_ar": "آلاته وأدواته، وسنوات عمله، كلها هنا. الناس يقولون إن هذه المباني لا يمكن أن تحترق، لكنهم مخطئون.",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Are his machines and his tools inside?",
+              "question_ar": "هل آلاته وأدواته في الداخل؟",
+              "answer_en": "Yes, inside are his machines and his tools.",
+              "answer_ar": "نعم، آلاته وأدواته في الداخل."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Are the people right or wrong?",
+              "question_ar": "هل الناس على حق أم على خطأ؟",
+              "answer_en": "They are wrong.",
+              "answer_ar": "هم مخطئون."
+            },
+            {
+              "type": "wh",
+              "question_en": "What do people say about these buildings?",
+              "question_ar": "ماذا يقول الناس عن هذه المباني؟",
+              "answer_en": "People say these buildings cannot burn.",
+              "answer_ar": "الناس يقولون إن هذه المباني لا يمكن أن تحترق."
+            }
+          ]
+        },
+        {
+          "section_id": 4,
+          "timestamp": "00:13:04",
+          "text_en": "Firefighters come from many towns. They cannot stop the fire. His son Charles is 24. He runs through the big crowd.",
+          "translation_ar": "يأتي رجال الإطفاء من مدن كثيرة، لكنهم لا يستطيعون إيقاف الحريق. ابنه تشارلز عمره 24 سنة، وهو يركض وسط الحشد الكبير.",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Can the firefighters stop the fire?",
+              "question_ar": "هل يستطيع رجال الإطفاء إيقاف الحريق؟",
+              "answer_en": "No, they cannot stop the fire.",
+              "answer_ar": "لا، لا يستطيعون إيقاف الحريق."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Is Charles his son or his brother?",
+              "question_ar": "هل تشارلز ابنه أم أخوه؟",
+              "answer_en": "Charles is his son.",
+              "answer_ar": "تشارلز هو ابنه."
+            },
+            {
+              "type": "wh",
+              "question_en": "How old is his son?",
+              "question_ar": "كم عمر ابنه؟",
+              "answer_en": "His son Charles is 24.",
+              "answer_ar": "ابنه تشارلز عمره 24 سنة."
+            }
+          ]
+        },
+        {
+          "section_id": 5,
+          "timestamp": "00:14:40",
+          "text_en": "He is looking for his father. He is afraid for him. Imagine you are Charles: your father is old, and his life's work is burning.",
+          "translation_ar": "إنه يبحث عن والده، وهو خائف عليه. تخيّل أنك تشارلز: والدك كبير في السن، وعمل حياته كله يحترق.",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Is Charles afraid for his father?",
+              "question_ar": "هل تشارلز خائف على والده؟",
+              "answer_en": "Yes, he is afraid for him.",
+              "answer_ar": "نعم، هو خائف عليه."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Is his father young or old?",
+              "question_ar": "هل والده شاب أم كبير في السن؟",
+              "answer_en": "His father is old.",
+              "answer_ar": "والده كبير في السن."
+            },
+            {
+              "type": "wh",
+              "question_en": "What is burning?",
+              "question_ar": "ما الذي يحترق؟",
+              "answer_en": "His life's work is burning.",
+              "answer_ar": "عمل حياته هو الذي يحترق."
+            }
+          ]
+        },
+        {
+          "section_id": 6,
+          "timestamp": "00:16:20",
+          "text_en": "You think he will be sad. Maybe he will cry. Charles finds him. His father is calm. He is watching the fire.",
+          "translation_ar": "تظن أنه سيكون حزيناً، وربما سيبكي. يعثر عليه تشارلز، لكن والده هادئ ويراقب الحريق.",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Does Charles find his father?",
+              "question_ar": "هل يجد تشارلز والده؟",
+              "answer_en": "Yes, Charles finds him.",
+              "answer_ar": "نعم، تشارلز يجده."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Is his father calm or sad?",
+              "question_ar": "هل والده هادئ أم حزين؟",
+              "answer_en": "His father is calm.",
+              "answer_ar": "والده هادئ."
+            },
+            {
+              "type": "wh",
+              "question_en": "What is his father watching?",
+              "question_ar": "ماذا يراقب والده؟",
+              "answer_en": "He is watching the fire.",
+              "answer_ar": "هو يراقب الحريق."
+            }
+          ]
+        },
+        {
+          "section_id": 7,
+          "timestamp": "00:18:10",
+          "text_en": "Then Edison says something strange to his son. He tells Charles to bring his mother and her friends. \"They'll never see a fire like this again,\" he says.",
+          "translation_ar": "ثم يقول إديسون شيئاً غريباً لابنه. يطلب من تشارلز أن يُحضر والدته وصديقاتها، ويقول: «لن يَرين حريقاً مثل هذا مرة أخرى».",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Does Edison say something strange to his son?",
+              "question_ar": "هل يقول إديسون شيئاً غريباً لابنه؟",
+              "answer_en": "Yes, he says something strange to his son.",
+              "answer_ar": "نعم، يقول شيئاً غريباً لابنه."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Does he ask for his mother or for the firefighters?",
+              "question_ar": "هل يطلب والدته أم رجال الإطفاء؟",
+              "answer_en": "He tells Charles to bring his mother and her friends.",
+              "answer_ar": "يطلب من تشارلز أن يُحضر والدته وصديقاتها."
+            },
+            {
+              "type": "wh",
+              "question_en": "What does Edison say about the fire?",
+              "question_ar": "ماذا يقول إديسون عن الحريق؟",
+              "answer_en": "He says they'll never see a fire like this again.",
+              "answer_ar": "يقول إنهن لن يرين حريقاً مثل هذا مرة أخرى."
+            }
+          ]
+        },
+        {
+          "section_id": 8,
+          "timestamp": "00:20:21",
+          "text_en": "Charles does not understand. His father is losing so much. Most of the buildings burn. The loss is almost $1 million.",
+          "translation_ar": "تشارلز لا يفهم؛ فوالده يخسر الكثير. معظم المباني تحترق، والخسارة تقارب مليون دولار.",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Does Charles understand?",
+              "question_ar": "هل يفهم تشارلز؟",
+              "answer_en": "No, Charles does not understand.",
+              "answer_ar": "لا، تشارلز لا يفهم."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Do most of the buildings burn or only one?",
+              "question_ar": "هل تحترق معظم المباني أم مبنى واحد فقط؟",
+              "answer_en": "Most of the buildings burn.",
+              "answer_ar": "معظم المباني تحترق."
+            },
+            {
+              "type": "wh",
+              "question_en": "How big is the loss?",
+              "question_ar": "كم حجم الخسارة؟",
+              "answer_en": "The loss is almost $1 million.",
+              "answer_ar": "الخسارة تقارب مليون دولار."
+            }
+          ]
+        },
+        {
+          "section_id": 9,
+          "timestamp": "00:22:20",
+          "text_en": "Now it is morning. Smoke is still in the cold air. Edison walks through what is left. Everything is black.",
+          "translation_ar": "الآن حلّ الصباح. الدخان لا يزال في الهواء البارد. يمشي إديسون بين ما تبقى، وكل شيء أصبح أسود.",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Is the smoke still in the air?",
+              "question_ar": "هل الدخان لا يزال في الهواء؟",
+              "answer_en": "Yes, smoke is still in the cold air.",
+              "answer_ar": "نعم، الدخان لا يزال في الهواء البارد."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Is everything black or white?",
+              "question_ar": "هل كل شيء أسود أم أبيض؟",
+              "answer_en": "Everything is black.",
+              "answer_ar": "كل شيء أسود."
+            },
+            {
+              "type": "wh",
+              "question_en": "Where does Edison walk?",
+              "question_ar": "أين يمشي إديسون؟",
+              "answer_en": "Edison walks through what is left.",
+              "answer_ar": "يمشي إديسون بين ما تبقى."
+            }
+          ]
+        },
+        {
+          "section_id": 10,
+          "timestamp": "00:24:20",
+          "text_en": "He does not talk about the fire. He talks about tomorrow. He tells the reporters he is 67; still, he will start again.",
+          "translation_ar": "لا يتحدث عن الحريق، بل يتحدث عن الغد. يخبر الصحفيين أن عمره 67 سنة، ومع ذلك سيبدأ من جديد.",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Does Edison talk about the fire?",
+              "question_ar": "هل يتحدث إديسون عن الحريق؟",
+              "answer_en": "No, he does not talk about the fire.",
+              "answer_ar": "لا، هو لا يتحدث عن الحريق."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Does he talk about the fire or about tomorrow?",
+              "question_ar": "هل يتحدث عن الحريق أم عن الغد؟",
+              "answer_en": "He talks about tomorrow.",
+              "answer_ar": "هو يتحدث عن الغد."
+            },
+            {
+              "type": "wh",
+              "question_en": "What does he tell the reporters?",
+              "question_ar": "ماذا يخبر الصحفيين؟",
+              "answer_en": "He tells the reporters he is 67; still, he will start again.",
+              "answer_ar": "يخبر الصحفيين أن عمره 67 سنة، ومع ذلك سيبدأ من جديد."
+            }
+          ]
+        },
+        {
+          "section_id": 11,
+          "timestamp": "00:26:14",
+          "text_en": "His workers clean. They build. They work very hard day after day. About three weeks later, parts of the factory work again.",
+          "translation_ar": "عماله ينظّفون ويبنون ويعملون بجد يوماً بعد يوم. وبعد حوالي ثلاثة أسابيع، تعود أجزاء من المصنع للعمل من جديد.",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Do his workers work hard?",
+              "question_ar": "هل يعمل عماله بجد؟",
+              "answer_en": "Yes, they work very hard day after day.",
+              "answer_ar": "نعم، يعملون بجد يوماً بعد يوم."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Does the factory work again after 3 weeks or 3 years?",
+              "question_ar": "هل يعود المصنع للعمل بعد 3 أسابيع أم 3 سنوات؟",
+              "answer_en": "About three weeks later, parts of the factory work again.",
+              "answer_ar": "بعد حوالي ثلاثة أسابيع تعود أجزاء من المصنع للعمل من جديد."
+            },
+            {
+              "type": "wh",
+              "question_en": "What do his workers do?",
+              "question_ar": "ماذا يفعل عماله؟",
+              "answer_en": "His workers clean and they build.",
+              "answer_ar": "عماله ينظّفون ويبنون."
+            }
+          ]
+        },
+        {
+          "section_id": 12,
+          "timestamp": "00:28:15",
+          "text_en": "The book The Obstacle Is the Way uses this night. Edison could not stop the fire. He could choose the next day.",
+          "translation_ar": "يستخدم كتاب «العقبة هي الطريق» هذه الليلة كمثال. لم يستطع إديسون إيقاف الحريق، لكنه استطاع أن يختار كيف يتصرف في اليوم التالي.",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Could Edison stop the fire?",
+              "question_ar": "هل استطاع إديسون إيقاف الحريق؟",
+              "answer_en": "No, Edison could not stop the fire.",
+              "answer_ar": "لا، لم يستطع إديسون إيقاف الحريق."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Could he choose the fire or the next day?",
+              "question_ar": "هل استطاع اختيار الحريق أم اليوم التالي؟",
+              "answer_en": "He could choose the next day.",
+              "answer_ar": "استطاع أن يختار اليوم التالي."
+            },
+            {
+              "type": "wh",
+              "question_en": "What book uses this night?",
+              "question_ar": "أي كتاب يستخدم هذه الليلة؟",
+              "answer_en": "The book The Obstacle Is the Way uses this night.",
+              "answer_ar": "كتاب «العقبة هي الطريق» يستخدم هذه الليلة."
+            }
+          ]
+        },
+        {
+          "section_id": 13,
+          "timestamp": "00:30:00",
+          "text_en": "Maybe you lost something this week: a test, a chance, a job. It is okay to feel sad tonight. Tomorrow morning, build one small thing. The fire takes one night; the morning is yours.",
+          "translation_ar": "ربما خسرت شيئاً هذا الأسبوع: اختباراً أو فرصة أو عملاً. لا بأس أن تشعر بالحزن الليلة، لكن في صباح الغد ابنِ شيئاً صغيراً واحداً. الحريق يأخذ ليلة واحدة، أما الصباح فهو ملكك.",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Is it okay to feel sad tonight?",
+              "question_ar": "هل لا بأس أن تشعر بالحزن الليلة؟",
+              "answer_en": "Yes, it is okay to feel sad tonight.",
+              "answer_ar": "نعم، لا بأس أن تشعر بالحزن الليلة."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Does the fire take one night or one year?",
+              "question_ar": "هل يأخذ الحريق ليلة واحدة أم سنة واحدة؟",
+              "answer_en": "The fire takes one night; the morning is yours.",
+              "answer_ar": "الحريق يأخذ ليلة واحدة، والصباح ملكك."
+            },
+            {
+              "type": "wh",
+              "question_en": "What can you build tomorrow morning?",
+              "question_ar": "ماذا يمكنك أن تبني صباح الغد؟",
+              "answer_en": "Tomorrow morning, build one small thing.",
+              "answer_ar": "في صباح الغد، ابنِ شيئاً صغيراً واحداً."
+            }
+          ]
+        }
+      ],
+      "grammar_focus": {
+        "topic": "am / is / are (Verb to be - Present)",
+        "explanation_ar": "تدرّبنا في هذه القصة على استخدام (am / is / are) لوصف الحالة والمكان في المضارع.",
+        "examples": [
+          "A factory is on fire.",
+          "The night is cold.",
+          "They are wrong.",
+          "His father is calm."
+        ]
+      }
+    },
+    {
+      "id": 2,
+      "level": "A0",
+      "title_en": "Two Men and Their Money",
+      "title_ar": "رجلان ومالهما",
+      "book_title": "The Psychology of Money",
+      "book_author": "Morgan Housel",
+      "video_start": "00:35:02",
+      "video_end": "01:01:31",
+      "words_practiced_in_video": 303,
+      "vocabulary": [
+        {
+          "word": "money",
+          "translation_ar": "مال"
+        },
+        {
+          "word": "house",
+          "translation_ar": "منزل"
+        },
+        {
+          "word": "car",
+          "translation_ar": "سيارة"
+        },
+        {
+          "word": "wood",
+          "translation_ar": "حطب / خشب"
+        },
+        {
+          "word": "wait",
+          "translation_ar": "ينتظر"
+        },
+        {
+          "word": "lose",
+          "translation_ar": "يخسر"
+        },
+        {
+          "word": "die",
+          "translation_ar": "يموت"
+        },
+        {
+          "word": "town",
+          "translation_ar": "بلدة"
+        },
+        {
+          "word": "save",
+          "translation_ar": "يدّخر"
+        },
+        {
+          "word": "secret",
+          "translation_ar": "سر"
+        }
+      ],
+      "sections": [
+        {
+          "section_id": 1,
+          "timestamp": "00:35:32",
+          "text_en": "Two men. Two lives. One big lesson about money. Morgan Housel tells their story in The Psychology of Money.",
+          "translation_ar": "رجلان، حياتان، ودرس واحد كبير عن المال. يروي مورغان هاوسل قصتهما في كتاب «سيكولوجية المال».",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Is this a story about two men?",
+              "question_ar": "هل هذه قصة عن رجلين؟",
+              "answer_en": "Yes, two men, two lives, and one big lesson about money.",
+              "answer_ar": "نعم، رجلان وحياتان ودرس واحد كبير عن المال."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Is the lesson about money or about cars?",
+              "question_ar": "هل الدرس عن المال أم عن السيارات؟",
+              "answer_en": "It is one big lesson about money.",
+              "answer_ar": "هو درس واحد كبير عن المال."
+            },
+            {
+              "type": "wh",
+              "question_en": "Who tells their story?",
+              "question_ar": "من يروي قصتهما؟",
+              "answer_en": "Morgan Housel tells their story in The Psychology of Money.",
+              "answer_ar": "مورغان هاوسل يروي قصتهما في كتاب سيكولوجية المال."
+            }
+          ]
+        },
+        {
+          "section_id": 2,
+          "timestamp": "00:37:30",
+          "text_en": "The first man is Ronald Read. He lived in Vermont in America. For many years, he fixed cars at a gas station.",
+          "translation_ar": "الرجل الأول هو رونالد ريد. عاش في فيرمونت بأمريكا، وعمل لسنوات طويلة في تصليح السيارات في محطة وقود.",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Did Ronald Read fix cars?",
+              "question_ar": "هل كان رونالد ريد يصلّح السيارات؟",
+              "answer_en": "Yes, for many years he fixed cars at a gas station.",
+              "answer_ar": "نعم، لسنوات عديدة كان يصلّح السيارات في محطة وقود."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Was he from Vermont or from New York?",
+              "question_ar": "هل كان من فيرمونت أم من نيويورك؟",
+              "answer_en": "He was from Vermont. He lived in Vermont in America.",
+              "answer_ar": "كان من فيرمونت، عاش في فيرمونت بأمريكا."
+            },
+            {
+              "type": "wh",
+              "question_en": "Where did he fix cars?",
+              "question_ar": "أين كان يصلّح السيارات؟",
+              "answer_en": "He fixed cars at a gas station.",
+              "answer_ar": "كان يصلّح السيارات في محطة وقود."
+            }
+          ]
+        },
+        {
+          "section_id": 3,
+          "timestamp": "00:39:20",
+          "text_en": "Then he cleaned floors in a big shop. It was simple work. He drove an old car. He cut his own wood for the fire.",
+          "translation_ar": "بعدها عمل في تنظيف الأرضيات بمتجر كبير. كان عملاً بسيطاً، وكان يقود سيارة قديمة ويقطع حطبه بنفسه للمدفأة.",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Was his work simple?",
+              "question_ar": "هل كان عمله بسيطاً؟",
+              "answer_en": "Yes, it was simple work.",
+              "answer_ar": "نعم، كان عملاً بسيطاً."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Was his car old or new?",
+              "question_ar": "هل كانت سيارته قديمة أم جديدة؟",
+              "answer_en": "His car was old. He drove an old car.",
+              "answer_ar": "كانت سيارته قديمة، كان يقود سيارة قديمة."
+            },
+            {
+              "type": "wh",
+              "question_en": "What did he cut for the fire?",
+              "question_ar": "ماذا كان يقطع للنار/المدفأة؟",
+              "answer_en": "He cut his own wood for the fire.",
+              "answer_ar": "كان يقطع حطبه بنفسه للمدفأة."
+            }
+          ]
+        },
+        {
+          "section_id": 4,
+          "timestamp": "00:41:00",
+          "text_en": "Every month he saved a little money, just a little. With it he bought small parts of big, strong companies. Then he waited. He waited for years and years.",
+          "translation_ar": "كل شهر كان يدّخر القليل من المال، قليلاً فقط. وبه كان يشتري أسهماً صغيرة في شركات كبيرة وقوية، ثم ينتظر لسنوات وسنوات.",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Did he save a lot of money every month?",
+              "question_ar": "هل كان يدّخر الكثير من المال كل شهر؟",
+              "answer_en": "No, every month he saved a little money, just a little.",
+              "answer_ar": "لا، كل شهر كان يدّخر القليل من المال فقط."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Were the companies small or big?",
+              "question_ar": "هل كانت الشركات صغيرة أم كبيرة؟",
+              "answer_en": "The companies were big and strong.",
+              "answer_ar": "كانت الشركات كبيرة وقوية."
+            },
+            {
+              "type": "wh",
+              "question_en": "What did he do then?",
+              "question_ar": "ماذا فعل بعد ذلك؟",
+              "answer_en": "Then he waited. He waited for years and years.",
+              "answer_ar": "ثم انتظر، انتظر لسنوات وسنوات."
+            }
+          ]
+        },
+        {
+          "section_id": 5,
+          "timestamp": "00:43:11",
+          "text_en": "The second man is Richard Fuscone. He studied at Harvard. He was a top boss at a New York bank.",
+          "translation_ar": "الرجل الثاني هو ريتشارد فوسكون. درس في جامعة هارفارد، وكان مديراً كبيراً في بنك بنيويورك.",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Was the second man a top boss?",
+              "question_ar": "هل كان الرجل الثاني مديراً كبيراً؟",
+              "answer_en": "Yes, he was a top boss at a New York bank.",
+              "answer_ar": "نعم، كان مديراً كبيراً في بنك بنيويورك."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Was the bank in New York or in Vermont?",
+              "question_ar": "هل كان البنك في نيويورك أم في فيرمونت؟",
+              "answer_en": "The bank was in New York.",
+              "answer_ar": "كان البنك في نيويورك."
+            },
+            {
+              "type": "wh",
+              "question_en": "Who was the second man?",
+              "question_ar": "من كان الرجل الثاني؟",
+              "answer_en": "The second man was Richard Fuscone.",
+              "answer_ar": "الرجل الثاني كان ريتشارد فوسكون."
+            }
+          ]
+        },
+        {
+          "section_id": 6,
+          "timestamp": "00:44:51",
+          "text_en": "He made a lot of money. He stopped work in his 40s. He wanted a very big house, so he borrowed a lot of money.",
+          "translation_ar": "كسب الكثير من المال، وتوقف عن العمل في الأربعينيات من عمره. أراد منزلاً كبيراً جداً، فاقترض الكثير من المال.",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Did he make a lot of money?",
+              "question_ar": "هل كسب الكثير من المال؟",
+              "answer_en": "Yes, he made a lot of money.",
+              "answer_ar": "نعم، كسب الكثير من المال."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Did he want a small house or a very big house?",
+              "question_ar": "هل أراد منزلاً صغيراً أم منزلاً كبيراً جداً؟",
+              "answer_en": "He wanted a very big house.",
+              "answer_ar": "أراد منزلاً كبيراً جداً."
+            },
+            {
+              "type": "wh",
+              "question_en": "What did he do for the house?",
+              "question_ar": "ماذا فعل من أجل المنزل؟",
+              "answer_en": "He borrowed a lot of money.",
+              "answer_ar": "اقترض الكثير من المال."
+            }
+          ]
+        },
+        {
+          "section_id": 7,
+          "timestamp": "00:46:43",
+          "text_en": "The house was huge. It had pools, lifts, and many rooms. Now you may say: the clever man wins, right?",
+          "translation_ar": "كان المنزل ضخماً؛ فيه مسابح ومصاعد وغرف كثيرة. الآن ربما تقول: الرجل الذكي هو الذي يفوز، أليس كذلك؟",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Was the house small?",
+              "question_ar": "هل كان المنزل صغيراً؟",
+              "answer_en": "No, the house was huge.",
+              "answer_ar": "لا، كان المنزل ضخماً."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Did the house have many rooms or one room?",
+              "question_ar": "هل كان في المنزل غرف كثيرة أم غرفة واحدة؟",
+              "answer_en": "It had pools, lifts, and many rooms.",
+              "answer_ar": "كان فيه مسابح ومصاعد وغرف كثيرة."
+            },
+            {
+              "type": "wh",
+              "question_en": "Who wins, you may say?",
+              "question_ar": "من قد تقول إنه سيفوز؟",
+              "answer_en": "You may say the clever man wins.",
+              "answer_ar": "قد تقول إن الرجل الذكي سيفوز."
+            }
+          ]
+        },
+        {
+          "section_id": 8,
+          "timestamp": "00:48:42",
+          "text_en": "In 2008, big money problems hit the whole world. Soon, he could not pay back his loans.",
+          "translation_ar": "في عام 2008، ضربت مشاكل مالية كبيرة العالم كله. وسرعان ما لم يعد قادراً على سداد قروضه.",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Could he pay back his loans?",
+              "question_ar": "هل استطاع سداد قروضه؟",
+              "answer_en": "No, soon he could not pay back his loans.",
+              "answer_ar": "لا، سرعان ما لم يستطع سداد قروضه."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Were the money problems in 2008 or in 2014?",
+              "question_ar": "هل كانت المشاكل المالية في 2008 أم في 2014؟",
+              "answer_en": "The money problems were in 2008.",
+              "answer_ar": "كانت المشاكل المالية في 2008."
+            },
+            {
+              "type": "wh",
+              "question_en": "What hit the whole world in 2008?",
+              "question_ar": "ماذا ضرب العالم كله في 2008؟",
+              "answer_en": "Big money problems hit the whole world.",
+              "answer_ar": "مشاكل مالية كبيرة ضربت العالم كله."
+            }
+          ]
+        },
+        {
+          "section_id": 9,
+          "timestamp": "00:50:30",
+          "text_en": "He lost his money. He lost his big house too. And the man who cleaned floors? He died in 2014 at 92.",
+          "translation_ar": "خسر ماله وخسر منزله الكبير أيضاً. أما الرجل الذي كان ينظف الأرضيات، فقد توفي عام 2014 بعمر 92 عاماً.",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Did he lose his big house?",
+              "question_ar": "هل خسر منزله الكبير؟",
+              "answer_en": "Yes, he lost his money and he lost his big house too.",
+              "answer_ar": "نعم، خسر ماله وخسر منزله الكبير أيضاً."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Was the man who cleaned floors old or young when he died?",
+              "question_ar": "هل كان الرجل الذي ينظف الأرضيات كبيراً أم شاباً عندما مات؟",
+              "answer_en": "He was old. He died in 2014 at 92.",
+              "answer_ar": "كان كبيراً في السن، توفي عام 2014 بعمر 92 عاماً."
+            },
+            {
+              "type": "wh",
+              "question_en": "When did he die?",
+              "question_ar": "متى توفي؟",
+              "answer_en": "He died in 2014 at 92.",
+              "answer_ar": "توفي عام 2014 بعمر 92 عاماً."
+            }
+          ]
+        },
+        {
+          "section_id": 10,
+          "timestamp": "00:52:48",
+          "text_en": "When he died, his town learned his secret. People were surprised. He had more than $8 million. Most of it went to his town's hospital and library.",
+          "translation_ar": "عندما توفي، عرفت بلدته سره. تفاجأ الناس! كان يملك أكثر من 8 ملايين دولار، وذهب معظمها إلى مستشفى بلدته ومكتبتها.",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Were people surprised?",
+              "question_ar": "هل تفاجأ الناس؟",
+              "answer_en": "Yes, people were surprised.",
+              "answer_ar": "نعم، تفاجأ الناس."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Did his money go to his town or to a bank?",
+              "question_ar": "هل ذهب ماله إلى بلدته أم إلى بنك؟",
+              "answer_en": "Most of it went to his town's hospital and library.",
+              "answer_ar": "معظم ماله ذهب إلى مستشفى بلدته ومكتبتها."
+            },
+            {
+              "type": "wh",
+              "question_en": "What was his secret?",
+              "question_ar": "ما كان سره؟",
+              "answer_en": "He had more than $8 million.",
+              "answer_ar": "كان يملك أكثر من 8 ملايين دولار."
+            }
+          ]
+        },
+        {
+          "section_id": 11,
+          "timestamp": "00:54:50",
+          "text_en": "So who was better with money? Not the man from Harvard. The quiet man who waited was better.",
+          "translation_ar": "إذن من كان أفضل في التعامل مع المال؟ ليس الرجل القادم من هارفارد، بل الرجل الهادئ الذي انتظر.",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Was the man from Harvard better with money?",
+              "question_ar": "هل كان الرجل من هارفارد أفضل في المال؟",
+              "answer_en": "No, not the man from Harvard.",
+              "answer_ar": "لا، ليس الرجل من هارفارد."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Was the better man quiet or loud?",
+              "question_ar": "هل كان الرجل الأفضل هادئاً أم صاخباً؟",
+              "answer_en": "The quiet man was better.",
+              "answer_ar": "الرجل الهادئ كان الأفضل."
+            },
+            {
+              "type": "wh",
+              "question_en": "Who was better with money?",
+              "question_ar": "من كان أفضل في التعامل مع المال؟",
+              "answer_en": "The quiet man who waited was better.",
+              "answer_ar": "الرجل الهادئ الذي انتظر كان الأفضل."
+            }
+          ]
+        },
+        {
+          "section_id": 12,
+          "timestamp": "00:56:20",
+          "text_en": "The old car, the wood, the waiting — that was his secret. With money, a clever mind is not enough. Daily habits matter more.",
+          "translation_ar": "السيارة القديمة، الحطب، والانتظار — ذلك كان سره. مع المال، العقل الذكي لا يكفي، بل العادات اليومية هي الأهم.",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Is a clever mind enough with money?",
+              "question_ar": "هل العقل الذكي كافٍ مع المال؟",
+              "answer_en": "No, with money a clever mind is not enough.",
+              "answer_ar": "لا، مع المال العقل الذكي لا يكفي."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Do daily habits matter more or a clever mind?",
+              "question_ar": "هل العادات اليومية أهم أم العقل الذكي؟",
+              "answer_en": "Daily habits matter more.",
+              "answer_ar": "العادات اليومية أهم."
+            },
+            {
+              "type": "wh",
+              "question_en": "What three things were his secret?",
+              "question_ar": "ما الأشياء الثلاثة التي كانت سره؟",
+              "answer_en": "The old car, the wood, and the waiting — that was his secret.",
+              "answer_ar": "السيارة القديمة والحطب والانتظار."
+            }
+          ]
+        },
+        {
+          "section_id": 13,
+          "timestamp": "00:58:30",
+          "text_en": "Save a little. Do not borrow for a big show. Then wait. English grows the same way: a little every day, for a long time. One rule for today: small, quiet, and every day.",
+          "translation_ar": "ادّخر القليل، ولا تقترض من أجل المظاهر، ثم انتظر. اللغة الإنجليزية تنمو بالطريقة نفسها: قليل كل يوم، ولفترة طويلة. قاعدة واحدة لليوم: خطوة صغيرة، هادئة، وكل يوم.",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Should you borrow for a big show?",
+              "question_ar": "هل يجب أن تقترض من أجل المظاهر؟",
+              "answer_en": "No, do not borrow for a big show.",
+              "answer_ar": "لا، لا تقترض من أجل المظاهر."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Should you save a lot at once or a little?",
+              "question_ar": "هل يجب أن تدّخر كثيراً دفعة واحدة أم قليلاً؟",
+              "answer_en": "Save a little, then wait.",
+              "answer_ar": "ادّخر قليلاً ثم انتظر."
+            },
+            {
+              "type": "wh",
+              "question_en": "How does English grow?",
+              "question_ar": "كيف تنمو اللغة الإنجليزية؟",
+              "answer_en": "English grows the same way: a little every day for a long time.",
+              "answer_ar": "تنمو الإنجليزية بنفس الطريقة: قليل كل يوم لفترة طويلة."
+            }
+          ]
+        }
+      ],
+      "grammar_focus": {
+        "topic": "was / were (Verb to be - Past)",
+        "explanation_ar": "تدرّبنا في هذه القصة على استخدام (was / were) للحديث عن الماضي مع المفرد والجمع.",
+        "examples": [
+          "It was simple work.",
+          "He was a top boss at a New York bank.",
+          "The house was huge.",
+          "People were surprised."
+        ]
+      }
+    },
+    {
+      "id": 3,
+      "level": "A0",
+      "title_en": "The Noisy Park",
+      "title_ar": "الحديقة الصاخبة",
+      "book_title": "The Art of Learning",
+      "book_author": "Josh Waitzkin",
+      "video_start": "01:02:45",
+      "video_end": "01:29:00",
+      "words_practiced_in_video": 314,
+      "vocabulary": [
+        {
+          "word": "quiet",
+          "translation_ar": "هادئ"
+        },
+        {
+          "word": "park",
+          "translation_ar": "حديقة"
+        },
+        {
+          "word": "noise",
+          "translation_ar": "ضوضاء"
+        },
+        {
+          "word": "play",
+          "translation_ar": "يلعب"
+        },
+        {
+          "word": "game",
+          "translation_ar": "لعبة"
+        },
+        {
+          "word": "fast",
+          "translation_ar": "سريع"
+        },
+        {
+          "word": "place",
+          "translation_ar": "مكان"
+        },
+        {
+          "word": "board",
+          "translation_ar": "لوحة الشطرنج"
+        },
+        {
+          "word": "calm",
+          "translation_ar": "هادئ النفس"
+        },
+        {
+          "word": "loud",
+          "translation_ar": "صاخب / عالٍ"
+        }
+      ],
+      "sections": [
+        {
+          "section_id": 1,
+          "timestamp": "01:03:11",
+          "text_en": "Look at this picture. There is a big park in New York. There are many small tables. On each table, there is chess.",
+          "translation_ar": "انظر إلى هذه الصورة. هناك حديقة كبيرة في نيويورك، وهناك العديد من الطاولات الصغيرة، وعلى كل طاولة توجد لعبة شطرنج.",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Is there a big park in New York?",
+              "question_ar": "هل توجد حديقة كبيرة في نيويورك؟",
+              "answer_en": "Yes, there is a big park in New York.",
+              "answer_ar": "نعم، توجد حديقة كبيرة في نيويورك."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Are there many tables or one table?",
+              "question_ar": "هل توجد طاولات كثيرة أم طاولة واحدة؟",
+              "answer_en": "There are many small tables.",
+              "answer_ar": "توجد العديد من الطاولات الصغيرة."
+            },
+            {
+              "type": "wh",
+              "question_en": "What is there on each table?",
+              "question_ar": "ماذا يوجد على كل طاولة؟",
+              "answer_en": "On each table, there is chess.",
+              "answer_ar": "على كل طاولة توجد لعبة شطرنج."
+            }
+          ]
+        },
+        {
+          "section_id": 2,
+          "timestamp": "01:05:11",
+          "text_en": "Men play very fast. They talk loudly. They laugh at each other. People walk by. Children shout. There is noise everywhere.",
+          "translation_ar": "الرجال يلعبون بسرعة كبيرة، يتحدثون بصوت عالٍ، ويضحكون على بعضهم. الناس يمرون بجانبهم، والأطفال يصرخون. هناك ضوضاء في كل مكان.",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Do the men play slowly?",
+              "question_ar": "هل يلعب الرجال ببطء؟",
+              "answer_en": "No, men play very fast.",
+              "answer_ar": "لا، الرجال يلعبون بسرعة كبيرة."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Do they talk loudly or softly?",
+              "question_ar": "هل يتحدثون بصوت عالٍ أم بهدوء؟",
+              "answer_en": "They talk loudly.",
+              "answer_ar": "هم يتحدثون بصوت عالٍ."
+            },
+            {
+              "type": "wh",
+              "question_en": "Where is there noise?",
+              "question_ar": "أين توجد الضوضاء؟",
+              "answer_en": "There is noise everywhere.",
+              "answer_ar": "توجد الضوضاء في كل مكان."
+            }
+          ]
+        },
+        {
+          "section_id": 3,
+          "timestamp": "01:07:01",
+          "text_en": "Now a question: where is the best place to learn chess? Stand at those tables and listen. Could this be a school?",
+          "translation_ar": "والآن سؤال: أين هو أفضل مكان لتعلّم الشطرنج؟ قف عند تلك الطاولات واستمع. هل يمكن أن يكون هذا المكان مدرسة؟",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Is there a question about chess?",
+              "question_ar": "هل يوجد سؤال عن الشطرنج؟",
+              "answer_en": "Yes, where is the best place to learn chess?",
+              "answer_ar": "نعم، أين هو أفضل مكان لتعلّم الشطرنج؟"
+            },
+            {
+              "type": "either_or",
+              "question_en": "Is the question about the best place or the best player?",
+              "question_ar": "هل السؤال عن أفضل مكان أم أفضل لاعب؟",
+              "answer_en": "The question is about the best place to learn chess.",
+              "answer_ar": "السؤال عن أفضل مكان لتعلّم الشطرنج."
+            },
+            {
+              "type": "wh",
+              "question_en": "Where do you stand and listen?",
+              "question_ar": "أين تقف وتستمع؟",
+              "answer_en": "Stand at those tables and listen.",
+              "answer_ar": "قف عند تلك الطاولات واستمع."
+            }
+          ]
+        },
+        {
+          "section_id": 4,
+          "timestamp": "01:09:14",
+          "text_en": "Most people say no. A quiet room is better. There is a good teacher and a clean board. Now meet a small boy. His name is Josh Waitzkin.",
+          "translation_ar": "معظم الناس يقولون لا، الغرفة الهادئة أفضل، حيث يوجد معلم جيد ورقعة نظيفة. والآن تعرّف على طفل صغير اسمه جوش وايتزكين.",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Is there a good teacher in a quiet room?",
+              "question_ar": "هل يوجد معلم جيد في الغرفة الهادئة؟",
+              "answer_en": "Yes, there is a good teacher and a clean board.",
+              "answer_ar": "نعم، يوجد معلم جيد ورقعة نظيفة."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Do most people say a quiet room or a noisy park?",
+              "question_ar": "هل يفضّل معظم الناس غرفة هادئة أم حديقة صاخبة؟",
+              "answer_en": "Most people say a quiet room is better.",
+              "answer_ar": "معظم الناس يقولون إن الغرفة الهادئة أفضل."
+            },
+            {
+              "type": "wh",
+              "question_en": "What is the boy's name?",
+              "question_ar": "ما اسم الصبي؟",
+              "answer_en": "His name is Josh Waitzkin.",
+              "answer_ar": "اسمه جوش وايتزكين."
+            }
+          ]
+        },
+        {
+          "section_id": 5,
+          "timestamp": "01:11:20",
+          "text_en": "He was 6 years old. He walked in this park with his mother. He saw the men and the fast chess. He loved it.",
+          "translation_ar": "كان عمره 6 سنوات. كان يمشي في هذه الحديقة مع والدته، فرأى الرجال ولعبة الشطرنج السريعة، وأحبها كثيراً.",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Was he six years old?",
+              "question_ar": "هل كان عمره ست سنوات؟",
+              "answer_en": "Yes, he was 6 years old.",
+              "answer_ar": "نعم، كان عمره 6 سنوات."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Did he walk in the park with his mother or his father?",
+              "question_ar": "هل مشى في الحديقة مع والدته أم والده؟",
+              "answer_en": "He walked in this park with his mother.",
+              "answer_ar": "مشى في هذه الحديقة مع والدته."
+            },
+            {
+              "type": "wh",
+              "question_en": "What did he see?",
+              "question_ar": "ماذا رأى؟",
+              "answer_en": "He saw the men and the fast chess.",
+              "answer_ar": "رأى الرجال والشطرنج السريع."
+            }
+          ]
+        },
+        {
+          "section_id": 6,
+          "timestamp": "01:13:10",
+          "text_en": "Soon he sat at the tables. He played against these men. The men were strong, clever players. They played every day.",
+          "translation_ar": "سرعان ما جلس إلى الطاولات ولعب ضد هؤلاء الرجال. كانوا لاعبين أقوياء وأذكياء، ويلعبون كل يوم.",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Did he play against these men?",
+              "question_ar": "هل لعب ضد هؤلاء الرجال؟",
+              "answer_en": "Yes, he played against these men.",
+              "answer_ar": "نعم، لعب ضد هؤلاء الرجال."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Were the men weak or strong players?",
+              "question_ar": "هل كان الرجال لاعبين ضعفاء أم أقوياء؟",
+              "answer_en": "The men were strong, clever players.",
+              "answer_ar": "كان الرجال لاعبين أقوياء وأذكياء."
+            },
+            {
+              "type": "wh",
+              "question_en": "How often did the men play?",
+              "question_ar": "كم مرة كان يلعب الرجال؟",
+              "answer_en": "They played every day.",
+              "answer_ar": "كانوا يلعبون كل يوم."
+            }
+          ]
+        },
+        {
+          "section_id": 7,
+          "timestamp": "01:14:53",
+          "text_en": "They talked to him during the game. They tried to scare him. They said things to make him angry. They made him feel small.",
+          "translation_ar": "كانوا يتحدثون إليه أثناء اللعب، ويحاولون إخافته، ويقولون أشياء لإغضابه وجعله يشعر أنه صغير.",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Did they talk to him during the game?",
+              "question_ar": "هل كانوا يتحدثون إليه أثناء اللعب؟",
+              "answer_en": "Yes, they talked to him during the game.",
+              "answer_ar": "نعم، كانوا يتحدثون إليه أثناء اللعب."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Did they try to help him or scare him?",
+              "question_ar": "هل حاولوا مساعدته أم إخافته؟",
+              "answer_en": "They tried to scare him.",
+              "answer_ar": "حاولوا إخافته."
+            },
+            {
+              "type": "wh",
+              "question_en": "How did they make him feel?",
+              "question_ar": "كيف جعلوه يشعر؟",
+              "answer_en": "They made him feel small.",
+              "answer_ar": "جعلوه يشعر بأنه صغير."
+            }
+          ]
+        },
+        {
+          "section_id": 8,
+          "timestamp": "01:16:30",
+          "text_en": "At first, the noise was hard for a small boy. He played them again and again. He did not stop coming.",
+          "translation_ar": "في البداية كانت الضوضاء صعبة على طفل صغير، لكنه لعب ضدهم مراراً وتكراراً، ولم يتوقف عن المجيء.",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Was the noise easy for him at first?",
+              "question_ar": "هل كانت الضوضاء سهلة عليه في البداية؟",
+              "answer_en": "No, at first the noise was hard for a small boy.",
+              "answer_ar": "لا، في البداية كانت الضوضاء صعبة على طفل صغير."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Did he stop coming or keep coming?",
+              "question_ar": "هل توقف عن المجيء أم استمر؟",
+              "answer_en": "He did not stop coming.",
+              "answer_ar": "لم يتوقف عن المجيء."
+            },
+            {
+              "type": "wh",
+              "question_en": "What did he do again and again?",
+              "question_ar": "ماذا فعل مراراً وتكراراً؟",
+              "answer_en": "He played them again and again.",
+              "answer_ar": "لعب ضدهم مراراً وتكراراً."
+            }
+          ]
+        },
+        {
+          "section_id": 9,
+          "timestamp": "01:18:10",
+          "text_en": "Each time, he watched the men. He listened to them. Slowly, he learned to stay calm in the noise. He looked at the board, not at the men.",
+          "translation_ar": "في كل مرة كان يراقب الرجال ويستمع إليهم. وببطء، تعلّم أن يبقى هادئاً وسط الضوضاء، وأن ينظر إلى رقعة الشطرنج لا إلى الرجال.",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Did he learn to stay calm?",
+              "question_ar": "هل تعلّم أن يبقى هادئاً؟",
+              "answer_en": "Yes, slowly he learned to stay calm in the noise.",
+              "answer_ar": "نعم، ببطء تعلّم أن يبقى هادئاً وسط الضوضاء."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Did he look at the board or at the men?",
+              "question_ar": "هل نظر إلى الرقعة أم إلى الرجال؟",
+              "answer_en": "He looked at the board, not at the men.",
+              "answer_ar": "نظر إلى الرقعة لا إلى الرجال."
+            },
+            {
+              "type": "wh",
+              "question_en": "What did he do each time?",
+              "question_ar": "ماذا كان يفعل في كل مرة؟",
+              "answer_en": "Each time he watched the men and listened to them.",
+              "answer_ar": "في كل مرة كان يراقب الرجال ويستمع إليهم."
+            }
+          ]
+        },
+        {
+          "section_id": 10,
+          "timestamp": "01:20:31",
+          "text_en": "The noise was still there. It did not move him now. Later, he won top chess prizes in America.",
+          "translation_ar": "الضوضاء ما زالت موجودة، لكنها لم تعد تؤثر فيه. وفيما بعد فاز بأكبر جوائز الشطرنج في أمريكا.",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Did the noise move him now?",
+              "question_ar": "هل كانت الضوضاء تؤثر فيه الآن؟",
+              "answer_en": "No, it did not move him now.",
+              "answer_ar": "لا، لم تعد تؤثر فيه."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Was the noise gone or still there?",
+              "question_ar": "هل اختفت الضوضاء أم بقيت موجودة؟",
+              "answer_en": "The noise was still there.",
+              "answer_ar": "الضوضاء كانت لا تزال موجودة."
+            },
+            {
+              "type": "wh",
+              "question_en": "What did he win later?",
+              "question_ar": "ماذا فاز به لاحقاً؟",
+              "answer_en": "Later he won top chess prizes in America.",
+              "answer_ar": "فاز لاحقاً بأهم جوائز الشطرنج في أمريكا."
+            }
+          ]
+        },
+        {
+          "section_id": 11,
+          "timestamp": "01:21:50",
+          "text_en": "He was still a boy. The noisy park was still his school. So here is the missing clue: the noise was the lesson.",
+          "translation_ar": "كان لا يزال طفلاً، وكانت الحديقة الصاخبة لا تزال مدرسته. وهنا السر المفقود: الضوضاء نفسها كانت هي الدرس.",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Was the noisy park still his school?",
+              "question_ar": "هل كانت الحديقة الصاخبة لا تزال مدرسته؟",
+              "answer_en": "Yes, the noisy park was still his school.",
+              "answer_ar": "نعم، كانت الحديقة الصاخبة لا تزال مدرسته."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Was he still a boy or a man?",
+              "question_ar": "هل كان لا يزال طفلاً أم رجلاً؟",
+              "answer_en": "He was still a boy.",
+              "answer_ar": "كان لا يزال طفلاً."
+            },
+            {
+              "type": "wh",
+              "question_en": "What was the lesson?",
+              "question_ar": "ما الذي كان الدرس؟",
+              "answer_en": "The noise was the lesson.",
+              "answer_ar": "الضوضاء كانت هي الدرس."
+            }
+          ]
+        },
+        {
+          "section_id": 12,
+          "timestamp": "01:23:40",
+          "text_en": "A quiet room teaches you the game. A noisy place teaches you calm. Now your English: books and classes are the quiet room.",
+          "translation_ar": "الغرفة الهادئة تعلّمك اللعبة، أما المكان الصاخب فيعلّمك الهدوء والثبات. والآن قارن ذلك بإنجليزيتك: الكتب والدروس هي الغرفة الهادئة.",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Does a noisy place teach you calm?",
+              "question_ar": "هل المكان الصاخب يعلّمك الهدوء؟",
+              "answer_en": "Yes, a noisy place teaches you calm.",
+              "answer_ar": "نعم، المكان الصاخب يعلّمك الهدوء."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Does a quiet room teach you the game or calm?",
+              "question_ar": "هل الغرفة الهادئة تعلّمك اللعبة أم الهدوء؟",
+              "answer_en": "A quiet room teaches you the game.",
+              "answer_ar": "الغرفة الهادئة تعلّمك اللعبة."
+            },
+            {
+              "type": "wh",
+              "question_en": "What is the quiet room for your English?",
+              "question_ar": "ما هي الغرفة الهادئة لتعلّمك الإنجليزية؟",
+              "answer_en": "Books and classes are the quiet room.",
+              "answer_ar": "الكتب والدروس هي الغرفة الهادئة."
+            }
+          ]
+        },
+        {
+          "section_id": 13,
+          "timestamp": "01:25:51",
+          "text_en": "Real English is loud. People speak fast. Nobody waits for you. So do not only study in a quiet room. Go where English is real. There is a noisy park for your English too. Where is yours?",
+          "translation_ar": "الإنجليزية الحقيقية صاخبة، الناس يتحدثون بسرعة ولا أحد ينتظرك. لذلك لا تدرس فقط في غرفة هادئة؛ اذهب حيث توجد الإنجليزية الحقيقية. هناك حديقة صاخبة لإنجليزيتك أيضاً — فأين حديقتك؟",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Is there a noisy park for your English?",
+              "question_ar": "هل توجد حديقة صاخبة للغتك الإنجليزية؟",
+              "answer_en": "Yes, there is a noisy park for your English too.",
+              "answer_ar": "نعم، توجد حديقة صاخبة لإنجليزيتك أيضاً."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Is real English quiet or loud?",
+              "question_ar": "هل الإنجليزية الحقيقية هادئة أم صاخبة؟",
+              "answer_en": "Real English is loud. People speak fast.",
+              "answer_ar": "الإنجليزية الحقيقية صاخبة والناس يتحدثون بسرعة."
+            },
+            {
+              "type": "wh",
+              "question_en": "Where should you go?",
+              "question_ar": "أين يجب أن تذهب؟",
+              "answer_en": "Go where English is real.",
+              "answer_ar": "اذهب حيث تكون الإنجليزية حقيقية."
+            }
+          ]
+        }
+      ],
+      "grammar_focus": {
+        "topic": "There is / There are",
+        "explanation_ar": "تدرّبنا في هذه القصة على استخدام (There is) للمفرد و(There are) للجمع للإشارة إلى وجود الأشياء.",
+        "examples": [
+          "There is a big park in New York.",
+          "There are many small tables.",
+          "On each table, there is chess.",
+          "There is noise everywhere."
+        ]
+      }
+    },
+    {
+      "id": 4,
+      "level": "A0",
+      "title_en": "The Strange Gift",
+      "title_ar": "الهدية الغريبة",
+      "book_title": "Influence",
+      "book_author": "Robert B. Cialdini",
+      "video_start": "01:32:20",
+      "video_end": "02:00:32",
+      "words_practiced_in_video": 322,
+      "vocabulary": [
+        {
+          "word": "hungry",
+          "translation_ar": "جائع"
+        },
+        {
+          "word": "country",
+          "translation_ar": "دولة / بلد"
+        },
+        {
+          "word": "remember",
+          "translation_ar": "يتذكر"
+        },
+        {
+          "word": "send",
+          "translation_ar": "يرسل"
+        },
+        {
+          "word": "food",
+          "translation_ar": "طعام"
+        },
+        {
+          "word": "thank",
+          "translation_ar": "يشكر"
+        },
+        {
+          "word": "friend",
+          "translation_ar": "صديق"
+        },
+        {
+          "word": "rain",
+          "translation_ar": "مطر"
+        },
+        {
+          "word": "gift",
+          "translation_ar": "هدية"
+        },
+        {
+          "word": "war",
+          "translation_ar": "حرب"
+        }
+      ],
+      "sections": [
+        {
+          "section_id": 1,
+          "timestamp": "01:32:50",
+          "text_en": "1985. In Ethiopia, in East Africa, there was almost no food. There was no rain. The crops died. Many people were hungry.",
+          "translation_ar": "عام 1985، في إثيوبيا شرق أفريقيا، لم يكن هناك طعام تقريباً. لم يكن هناك مطر، وماتت المحاصيل، وكان الكثير من الناس جائعين.",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Was there food in Ethiopia in 1985?",
+              "question_ar": "هل كان هناك طعام في إثيوبيا عام 1985؟",
+              "answer_en": "No, there was almost no food.",
+              "answer_ar": "لا، لم يكن هناك طعام تقريباً."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Was there rain or was there no rain?",
+              "question_ar": "هل كان هناك مطر أم لم يكن هناك مطر؟",
+              "answer_en": "There was no rain.",
+              "answer_ar": "لم يكن هناك مطر."
+            },
+            {
+              "type": "wh",
+              "question_en": "Who was hungry?",
+              "question_ar": "من كان جائعاً؟",
+              "answer_en": "Many people were hungry.",
+              "answer_ar": "الكثير من الناس كانوا جائعين."
+            }
+          ]
+        },
+        {
+          "section_id": 2,
+          "timestamp": "01:34:55",
+          "text_en": "There was also war. It was a very hard time. Countries around the world sent food and money to Ethiopia. Then, far away, something terrible happened in Mexico.",
+          "translation_ar": "كانت هناك حرب أيضاً، وكان وقتاً صعباً جداً. أرسلت دول العالم الطعام والمال إلى إثيوبيا. ثم في مكان بعيد، حدث أمر مروع في المكسيك.",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Was there also war?",
+              "question_ar": "هل كانت هناك حرب أيضاً؟",
+              "answer_en": "Yes, there was also war.",
+              "answer_ar": "نعم، كانت هناك حرب أيضاً."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Did countries send food or did they send nothing?",
+              "question_ar": "هل أرسلت الدول طعاماً أم لم ترسل شيئاً؟",
+              "answer_en": "They sent food and money to Ethiopia.",
+              "answer_ar": "أرسلت الطعام والمال إلى إثيوبيا."
+            },
+            {
+              "type": "wh",
+              "question_en": "Where did something terrible happen?",
+              "question_ar": "أين حدث أمر مروع؟",
+              "answer_en": "Something terrible happened in Mexico.",
+              "answer_ar": "حدث أمر مروع في المكسيك."
+            }
+          ]
+        },
+        {
+          "section_id": 3,
+          "timestamp": "01:36:50",
+          "text_en": "There was a strong earthquake in Mexico City. Big buildings fell down in seconds. Thousands of people died. Many families lost their homes.",
+          "translation_ar": "وقع زلزال قوي في مدينة مكسيكو. انهارت مبانٍ كبيرة في ثوانٍ، ومات آلاف الناس، وفقدت عائلات كثيرة منازلها.",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Was there an earthquake in Mexico City?",
+              "question_ar": "هل وقع زلزال في مدينة مكسيكو؟",
+              "answer_en": "Yes, there was a strong earthquake in Mexico City.",
+              "answer_ar": "نعم، وقع زلزال قوي في مدينة مكسيكو."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Did big buildings fall in seconds or in days?",
+              "question_ar": "هل انهارت المباني الكبيرة في ثوانٍ أم في أيام؟",
+              "answer_en": "Big buildings fell down in seconds.",
+              "answer_ar": "انهارت المباني الكبيرة في ثوانٍ."
+            },
+            {
+              "type": "wh",
+              "question_en": "What did many families lose?",
+              "question_ar": "ماذا فقدت الكثير من العائلات؟",
+              "answer_en": "Many families lost their homes.",
+              "answer_ar": "فقدت الكثير من العائلات منازلها."
+            }
+          ]
+        },
+        {
+          "section_id": 4,
+          "timestamp": "01:38:52",
+          "text_en": "Now Mexico needed help too. Many countries sent help. One gift was $5,000. Guess where it came from.",
+          "translation_ar": "الآن احتاجت المكسيك للمساعدة أيضاً. أرسلت دول كثيرة المساعدات، وكانت إحدى الهدايا 5000 دولار. خمّن من أين جاءت؟",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Did Mexico need help?",
+              "question_ar": "هل احتاجت المكسيك للمساعدة؟",
+              "answer_en": "Yes, Mexico needed help too.",
+              "answer_ar": "نعم، احتاجت المكسيك للمساعدة أيضاً."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Was the gift $5,000 or $50?",
+              "question_ar": "هل كانت الهدية 5000 دولار أم 50 دولاراً؟",
+              "answer_en": "One gift was $5,000.",
+              "answer_ar": "كانت الهدية 5000 دولار."
+            },
+            {
+              "type": "wh",
+              "question_en": "What did many countries send?",
+              "question_ar": "ماذا أرسلت الكثير من الدول؟",
+              "answer_en": "Many countries sent help.",
+              "answer_ar": "أرسلت الكثير من الدول المساعدة."
+            }
+          ]
+        },
+        {
+          "section_id": 5,
+          "timestamp": "01:40:40",
+          "text_en": "It came from Ethiopia. The Ethiopian Red Cross sent this gift. A writer named Robert Cialdini read this news. It surprised him.",
+          "translation_ar": "لقد جاءت من إثيوبيا! الصليب الأحمر الإثيوبي هو من أرسل هذه الهدية. قرأ كاتب اسمه روبرت تشالديني هذا الخبر، فأدهشه.",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Did the gift come from Ethiopia?",
+              "question_ar": "هل جاءت الهدية من إثيوبيا؟",
+              "answer_en": "Yes, it came from Ethiopia.",
+              "answer_ar": "نعم، جاءت من إثيوبيا."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Did the Red Cross or a writer send this gift?",
+              "question_ar": "هل أرسل الصليب الأحمر هذه الهدية أم كاتب؟",
+              "answer_en": "The Ethiopian Red Cross sent this gift.",
+              "answer_ar": "الصليب الأحمر الإثيوبي أرسل هذه الهدية."
+            },
+            {
+              "type": "wh",
+              "question_en": "Who read this news?",
+              "question_ar": "من قرأ هذا الخبر؟",
+              "answer_en": "A writer named Robert Cialdini read this news.",
+              "answer_ar": "كاتب اسمه روبرت تشالديني قرأ هذا الخبر."
+            }
+          ]
+        },
+        {
+          "section_id": 6,
+          "timestamp": "01:42:41",
+          "text_en": "Maybe you feel the same. Ethiopia needed that money. Its people were hungry. Maybe it was a mistake. Maybe someone wrote the wrong country.",
+          "translation_ar": "ربما تشعر بنفس الشيء: إثيوبيا كانت بحاجة إلى ذلك المال، وشعبها كان جائعاً. ربما كان خطأ، أو ربما كتب أحدهم اسم دولة خاطئة.",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Were the people of Ethiopia hungry?",
+              "question_ar": "هل كان شعب إثيوبيا جائعاً؟",
+              "answer_en": "Yes, Ethiopia needed that money. Its people were hungry.",
+              "answer_ar": "نعم، كانت إثيوبيا بحاجة لذلك المال وشعبها كان جائعاً."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Did someone write the right country or the wrong country?",
+              "question_ar": "هل كتب أحدهم الدولة الصحيحة أم الدولة الخطأ؟",
+              "answer_en": "Maybe someone wrote the wrong country.",
+              "answer_ar": "ربما كتب أحدهم الدولة الخطأ."
+            },
+            {
+              "type": "wh",
+              "question_en": "What did Ethiopia need?",
+              "question_ar": "ماذا احتاجت إثيوبيا؟",
+              "answer_en": "Ethiopia needed that money.",
+              "answer_ar": "إثيوبيا احتاجت ذلك المال."
+            }
+          ]
+        },
+        {
+          "section_id": 7,
+          "timestamp": "01:44:31",
+          "text_en": "Why would hungry people send money to another country? Then Cialdini learned why. There was an old reason.",
+          "translation_ar": "لماذا يرسل أناس جائعون مالاً إلى دولة أخرى؟ ثم عرف تشالديني السبب — كان هناك سبب قديم.",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Did hungry people send money to another country?",
+              "question_ar": "هل أرسل أناس جائعون مالاً لدولة أخرى؟",
+              "answer_en": "Yes, hungry people sent money to another country.",
+              "answer_ar": "نعم، أرسل أناس جائعون مالاً لدولة أخرى."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Was there a new reason or an old reason?",
+              "question_ar": "هل كان هناك سبب جديد أم سبب قديم؟",
+              "answer_en": "There was an old reason.",
+              "answer_ar": "كان هناك سبب قديم."
+            },
+            {
+              "type": "wh",
+              "question_en": "Who learned why?",
+              "question_ar": "من عرف السبب؟",
+              "answer_en": "Cialdini learned why.",
+              "answer_ar": "تشالديني عرف السبب."
+            }
+          ]
+        },
+        {
+          "section_id": 8,
+          "timestamp": "01:46:11",
+          "text_en": "Long before, in 1935, there was another war. The army of Italy attacked Ethiopia. Ethiopia needed friends. There were many strong countries; they did very little.",
+          "translation_ar": "قبل ذلك بوقت طويل، في عام 1935، كانت هناك حرب أخرى؛ هاجم جيش إيطاليا إثيوبيا. احتاجت إثيوبيا إلى أصدقاء، لكن الدول القوية الكثيرة لم تفعل إلا القليل.",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Was there another war in 1935?",
+              "question_ar": "هل كانت هناك حرب أخرى في 1935؟",
+              "answer_en": "Yes, in 1935 there was another war.",
+              "answer_ar": "نعم، في 1935 كانت هناك حرب أخرى."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Did the army of Italy or Mexico attack Ethiopia?",
+              "question_ar": "هل هاجم جيش إيطاليا إثيوبيا أم جيش المكسيك؟",
+              "answer_en": "The army of Italy attacked Ethiopia.",
+              "answer_ar": "جيش إيطاليا هاجم إثيوبيا."
+            },
+            {
+              "type": "wh",
+              "question_en": "What did Ethiopia need?",
+              "question_ar": "ماذا احتاجت إثيوبيا؟",
+              "answer_en": "Ethiopia needed friends.",
+              "answer_ar": "إثيوبيا احتاجت أصدقاء."
+            }
+          ]
+        },
+        {
+          "section_id": 9,
+          "timestamp": "01:48:22",
+          "text_en": "Mexico was far away, but Mexico spoke up for Ethiopia. It stood with Ethiopia. Ethiopia did not forget. 50 years later, it paid back.",
+          "translation_ar": "كانت المكسيك بعيدة، لكنها دافعت عن إثيوبيا ووقفت معها. لم تنسَ إثيوبيا ذلك، وبعد 50 عاماً ردّت الجميل.",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Did Mexico speak up for Ethiopia?",
+              "question_ar": "هل دافعت المكسيك عن إثيوبيا؟",
+              "answer_en": "Yes, Mexico spoke up for Ethiopia.",
+              "answer_ar": "نعم، دافعت المكسيك عن إثيوبيا."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Did Ethiopia forget or did it remember?",
+              "question_ar": "هل نسيت إثيوبيا أم تذكرت؟",
+              "answer_en": "Ethiopia did not forget.",
+              "answer_ar": "إثيوبيا لم تنسَ."
+            },
+            {
+              "type": "wh",
+              "question_en": "When did Ethiopia pay back?",
+              "question_ar": "متى ردّت إثيوبيا الجميل؟",
+              "answer_en": "50 years later, it paid back.",
+              "answer_ar": "بعد 50 سنة ردّت الجميل."
+            }
+          ]
+        },
+        {
+          "section_id": 10,
+          "timestamp": "01:50:21",
+          "text_en": "Now look at the same news again. There was no mistake. The gift was a thank you that waited 50 years.",
+          "translation_ar": "الآن انظر إلى نفس الخبر مرة أخرى: لم يكن هناك أي خطأ. الهدية كانت كلمة «شكراً» انتظرت 50 عاماً.",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Was there a mistake?",
+              "question_ar": "هل كان هناك خطأ؟",
+              "answer_en": "No, there was no mistake.",
+              "answer_ar": "لا، لم يكن هناك خطأ."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Was the gift a thank you or a mistake?",
+              "question_ar": "هل كانت الهدية شكراً أم خطأ؟",
+              "answer_en": "The gift was a thank you.",
+              "answer_ar": "كانت الهدية شكراً."
+            },
+            {
+              "type": "wh",
+              "question_en": "How long did the thank you wait?",
+              "question_ar": "كم انتظر ذلك الشكر؟",
+              "answer_en": "It waited 50 years.",
+              "answer_ar": "انتظر 50 سنة."
+            }
+          ]
+        },
+        {
+          "section_id": 11,
+          "timestamp": "01:52:00",
+          "text_en": "Ethiopia was poor and hungry. It still remembered its friend. Years later, he put this story in his book Influence.",
+          "translation_ar": "كانت إثيوبيا فقيرة وجائعة، ومع ذلك تذكّرت صديقتها. وبعد سنوات، وضع الكاتب هذه القصة في كتابه «التأثير».",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Was Ethiopia rich?",
+              "question_ar": "هل كانت إثيوبيا غنية؟",
+              "answer_en": "No, Ethiopia was poor and hungry.",
+              "answer_ar": "لا، كانت إثيوبيا فقيرة وجائعة."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Did Ethiopia remember or forget its friend?",
+              "question_ar": "هل تذكّرت إثيوبيا صديقتها أم نسيتها؟",
+              "answer_en": "It still remembered its friend.",
+              "answer_ar": "لا تزال تتذكر صديقتها."
+            },
+            {
+              "type": "wh",
+              "question_en": "Where did he put this story?",
+              "question_ar": "أين وضع هذه القصة؟",
+              "answer_en": "He put this story in his book Influence.",
+              "answer_ar": "وضع هذه القصة في كتابه «التأثير»."
+            }
+          ]
+        },
+        {
+          "section_id": 12,
+          "timestamp": "01:53:52",
+          "text_en": "Kindness is not lost. People remember it. Families remember. Countries remember. Sometimes for a very long time. Think about the people who helped you with English.",
+          "translation_ar": "اللطف لا يضيع؛ الناس يتذكرونه، والعائلات تتذكره، والدول تتذكره، وأحياناً لوقت طويل جداً. فكّر في الأشخاص الذين ساعدوك في تعلّم الإنجليزية.",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Is kindness lost?",
+              "question_ar": "هل يضيع اللطف؟",
+              "answer_en": "No, kindness is not lost.",
+              "answer_ar": "لا، اللطف لا يضيع."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Do people remember kindness or do they forget it?",
+              "question_ar": "هل يتذكر الناس اللطف أم ينسونه؟",
+              "answer_en": "People remember it.",
+              "answer_ar": "الناس يتذكرونه."
+            },
+            {
+              "type": "wh",
+              "question_en": "Who remembers?",
+              "question_ar": "من يتذكر؟",
+              "answer_en": "Families remember. Countries remember. Maybe a teacher, a friend, a video, or a book remembers.",
+              "answer_ar": "العائلات تتذكر، والدول تتذكر."
+            }
+          ]
+        },
+        {
+          "section_id": 13,
+          "timestamp": "01:56:16",
+          "text_en": "1985. There was no rain and no food. A hungry country still said \"Thank you.\"",
+          "translation_ar": "عام 1985: لم يكن هناك مطر ولا طعام، ومع ذلك قالت دولة جائعة «شكراً لك».",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Was there rain in 1985?",
+              "question_ar": "هل كان هناك مطر في 1985؟",
+              "answer_en": "No, there was no rain and no food.",
+              "answer_ar": "لا، لم يكن هناك مطر ولا طعام."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Did a hungry country say thank you or say nothing?",
+              "question_ar": "هل قالت الدولة الجائعة شكراً أم لم تقل شيئاً؟",
+              "answer_en": "A hungry country still said thank you.",
+              "answer_ar": "الدولة الجائعة قالت شكراً."
+            },
+            {
+              "type": "wh",
+              "question_en": "Who helped you with English?",
+              "question_ar": "من ساعدك في اللغة الإنجليزية؟",
+              "answer_en": "Maybe a teacher, a friend, a video, or a book.",
+              "answer_ar": "ربما معلم، أو صديق، أو فيديو، أو كتاب."
+            }
+          ]
+        },
+        {
+          "section_id": 14,
+          "timestamp": "01:58:11",
+          "text_en": "It remembered. Now it is your turn. Today, write one short thank you in English. Send it to someone who helped you.",
+          "translation_ar": "لقد تذكّرت الجميل. والآن جاء دورك: اكتب اليوم رسالة شكر قصيرة بالإنجليزية وأرسلها لشخص ساعدك.",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Is it your turn now?",
+              "question_ar": "هل جاء دورك الآن؟",
+              "answer_en": "Yes, now it is your turn.",
+              "answer_ar": "نعم، الآن دورك."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Do you write a thank you in English or in Arabic?",
+              "question_ar": "هل تكتب الشكر بالإنجليزية أم بالعربية؟",
+              "answer_en": "Write one short thank you in English.",
+              "answer_ar": "اكتب رسالة شكر قصيرة بالإنجليزية."
+            },
+            {
+              "type": "wh",
+              "question_en": "Who do you send it to?",
+              "question_ar": "لمن ترسلها؟",
+              "answer_en": "Send it to someone who helped you.",
+              "answer_ar": "أرسلها لشخص ساعدك."
+            }
+          ]
+        }
+      ],
+      "grammar_focus": {
+        "topic": "There was / There were",
+        "explanation_ar": "تدرّبنا في هذه القصة على استخدام (There was / There were) للحديث عمّا كان موجوداً في الماضي.",
+        "examples": [
+          "There was almost no food.",
+          "There was no rain.",
+          "There was also war.",
+          "There was a strong earthquake in Mexico City."
+        ]
+      }
+    },
+    {
+      "id": 5,
+      "level": "A0",
+      "title_en": "The Old Barrel",
+      "title_ar": "البرميل القديم",
+      "book_title": "Lincoln the Unknown",
+      "book_author": "Dale Carnegie",
+      "video_start": "02:01:47",
+      "video_end": "02:28:22",
+      "words_practiced_in_video": 305,
+      "vocabulary": [
+        {
+          "word": "old",
+          "translation_ar": "قديم"
+        },
+        {
+          "word": "read",
+          "translation_ar": "يقرأ"
+        },
+        {
+          "word": "book",
+          "translation_ar": "كتاب"
+        },
+        {
+          "word": "page",
+          "translation_ar": "صفحة"
+        },
+        {
+          "word": "barrel",
+          "translation_ar": "برميل"
+        },
+        {
+          "word": "young",
+          "translation_ar": "شاب"
+        },
+        {
+          "word": "lawyer",
+          "translation_ar": "محامٍ"
+        },
+        {
+          "word": "open",
+          "translation_ar": "يفتح"
+        },
+        {
+          "word": "new",
+          "translation_ar": "جديد"
+        },
+        {
+          "word": "magic",
+          "translation_ar": "سحر"
+        }
+      ],
+      "sections": [
+        {
+          "section_id": 1,
+          "timestamp": "02:02:11",
+          "text_en": "An old wooden barrel — dusty, heavy, full of old things. Nobody wanted this barrel. Its owner wanted it gone. Long ago, a young man ran a small shop.",
+          "translation_ar": "برميل خشبي قديم؛ مغبّر، ثقيل، ومليء بأشياء قديمة. لا أحد يريد هذا البرميل، وصاحبه يريد التخلص منه. منذ زمن بعيد، كان شاب يدير متجراً صغيراً.",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Was it an old barrel?",
+              "question_ar": "هل كان برميلاً قديماً؟",
+              "answer_en": "Yes, it was an old wooden barrel.",
+              "answer_ar": "نعم، كان برميلاً خشبياً قديماً."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Did a young man or an old man run the shop?",
+              "question_ar": "هل كان شاب أم رجل كبير يدير المتجر؟",
+              "answer_en": "A young man ran a small shop.",
+              "answer_ar": "شاب كان يدير متجراً صغيراً."
+            },
+            {
+              "type": "wh",
+              "question_en": "Who wanted the barrel?",
+              "question_ar": "من كان يريد البرميل؟",
+              "answer_en": "Nobody wanted this barrel.",
+              "answer_ar": "لا أحد كان يريد هذا البرميل."
+            }
+          ]
+        },
+        {
+          "section_id": 2,
+          "timestamp": "02:04:33",
+          "text_en": "The shop was in New Salem, a tiny American village. He was tall, strong, and poor. He had very little school. The young man's name was Abraham Lincoln.",
+          "translation_ar": "كان المتجر في نيو سالم، وهي قرية أمريكية صغيرة جداً. كان طويلاً وقوياً وفقيراً، وتلقى تعليماً مدرسياً قليلاً جداً. كان اسم الشاب أبراهام لينكولن.",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Was the shop in a big city?",
+              "question_ar": "هل كان المتجر في مدينة كبيرة؟",
+              "answer_en": "No, the shop was in New Salem, a tiny American village.",
+              "answer_ar": "لا، كان المتجر في نيو سالم، قرية أمريكية صغيرة."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Was the young man rich or poor?",
+              "question_ar": "هل كان الشاب غنياً أم فقيراً؟",
+              "answer_en": "He was tall, strong, and poor.",
+              "answer_ar": "كان طويلاً وقوياً وفقيراً."
+            },
+            {
+              "type": "wh",
+              "question_en": "What was the young man's name?",
+              "question_ar": "ما اسم الشاب؟",
+              "answer_en": "The young man's name was Abraham Lincoln.",
+              "answer_ar": "كان اسم الشاب أبراهام لينكولن."
+            }
+          ]
+        },
+        {
+          "section_id": 3,
+          "timestamp": "02:06:54",
+          "text_en": "One day, a traveler stopped his wagon at the shop. The wagon was full. He was moving far to the west.",
+          "translation_ar": "في أحد الأيام، أوقف مسافر عربته أمام المتجر. كانت العربة ممتلئة، وكان ينتقل بعيداً نحو الغرب.",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Did a traveler stop at the shop?",
+              "question_ar": "هل توقف مسافر عند المتجر؟",
+              "answer_en": "Yes, a traveler stopped his wagon at the shop.",
+              "answer_ar": "نعم، أوقف مسافر عربته عند المتجر."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Was the wagon full or empty?",
+              "question_ar": "هل كانت العربة ممتلئة أم فارغة؟",
+              "answer_en": "The wagon was full.",
+              "answer_ar": "كانت العربة ممتلئة."
+            },
+            {
+              "type": "wh",
+              "question_en": "Where was he moving?",
+              "question_ar": "إلى أين كان ينتقل؟",
+              "answer_en": "He was moving far to the west.",
+              "answer_ar": "كان ينتقل بعيداً إلى الغرب."
+            }
+          ]
+        },
+        {
+          "section_id": 4,
+          "timestamp": "02:08:23",
+          "text_en": "He asked Lincoln to buy an old barrel. He needed space. The young man did not need it, but he wanted to help.",
+          "translation_ar": "طلب من لينكولن أن يشتري برميلاً قديماً لأنه يحتاج مساحة في عربته. لم يكن الشاب يحتاجه، لكنه أراد المساعدة.",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Did he ask Lincoln to buy an old barrel?",
+              "question_ar": "هل طلب من لينكولن شراء برميل قديم؟",
+              "answer_en": "Yes, he asked Lincoln to buy an old barrel.",
+              "answer_ar": "نعم، طلب من لينكولن شراء برميل قديم."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Did the young man need the barrel or did he want to help?",
+              "question_ar": "هل احتاج الشاب البرميل أم أراد المساعدة؟",
+              "answer_en": "He did not need it; he wanted to help.",
+              "answer_ar": "لم يحتجه، بل أراد المساعدة."
+            },
+            {
+              "type": "wh",
+              "question_en": "What did the traveler need?",
+              "question_ar": "ماذا احتاج المسافر؟",
+              "answer_en": "He needed space.",
+              "answer_ar": "احتاج مساحة."
+            }
+          ]
+        },
+        {
+          "section_id": 5,
+          "timestamp": "02:10:10",
+          "text_en": "He paid 50 cents for it. Then he put the barrel in a corner. Sometime later, he emptied the barrel onto the floor.",
+          "translation_ar": "دفع 50 سنتاً ثمناً له، ثم وضعه في إحدى الزوايا. وبعد فترة، أفرغ محتويات البرميل على الأرض.",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Did he pay 50 cents for the barrel?",
+              "question_ar": "هل دفع 50 سنتاً ثمناً للبرميل؟",
+              "answer_en": "Yes, he paid 50 cents for it.",
+              "answer_ar": "نعم، دفع 50 سنتاً ثمناً له."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Did he put the barrel in a corner or on the table?",
+              "question_ar": "هل وضع البرميل في زاوية أم على الطاولة؟",
+              "answer_en": "He put the barrel in a corner.",
+              "answer_ar": "وضعه في زاوية."
+            },
+            {
+              "type": "wh",
+              "question_en": "What did he do sometime later?",
+              "question_ar": "ماذا فعل بعد ذلك بوقت؟",
+              "answer_en": "He emptied the barrel onto the floor.",
+              "answer_ar": "أفرغ البرميل على الأرض."
+            }
+          ]
+        },
+        {
+          "section_id": 6,
+          "timestamp": "02:11:55",
+          "text_en": "Old things, more old things... then at the very bottom: books! They were famous law books by a man called Blackstone. Law books explain the rules that a country follows.",
+          "translation_ar": "أشياء قديمة، والمزيد من الأشياء القديمة... ثم في القاع تماماً: كتب! كانت كتب قانون مشهورة لكاتب يُدعى بلاكستون. كتب القانون تشرح القواعد التي تسير عليها الدولة.",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Were there books at the bottom of the barrel?",
+              "question_ar": "هل كانت هناك كتب في قاع البرميل؟",
+              "answer_en": "Yes, at the very bottom there were books.",
+              "answer_ar": "نعم، في القاع تماماً كانت هناك كتب."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Were they law books or story books?",
+              "question_ar": "هل كانت كتب قانون أم كتب قصص؟",
+              "answer_en": "They were famous law books.",
+              "answer_ar": "كانت كتب قانون مشهورة."
+            },
+            {
+              "type": "wh",
+              "question_en": "What do law books explain?",
+              "question_ar": "ماذا تشرح كتب القانون؟",
+              "answer_en": "Law books explain the rules that a country follows.",
+              "answer_ar": "كتب القانون تشرح القواعد التي تتبعها الدولة."
+            }
+          ]
+        },
+        {
+          "section_id": 7,
+          "timestamp": "02:14:12",
+          "text_en": "He sat down and started to read. He could not stop. Few customers came in summer, so he read and read and read.",
+          "translation_ar": "جلس وبدأ يقرأ، ولم يستطع التوقف. كان عدد الزبائن قليلاً في الصيف، لذلك قرأ وقرأ وقرأ.",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Did he stop reading?",
+              "question_ar": "هل توقف عن القراءة؟",
+              "answer_en": "No, he could not stop.",
+              "answer_ar": "لا، لم يستطع التوقف."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Did many customers come in summer or few customers?",
+              "question_ar": "هل جاء زبائن كثيرون أم قليلون في الصيف؟",
+              "answer_en": "Few customers came in summer.",
+              "answer_ar": "جاء زبائن قليلون في الصيف."
+            },
+            {
+              "type": "wh",
+              "question_en": "What did he do in the summer?",
+              "question_ar": "ماذا فعل في الصيف؟",
+              "answer_en": "He read and read and read.",
+              "answer_ar": "قرأ وقرأ وقرأ."
+            }
+          ]
+        },
+        {
+          "section_id": 8,
+          "timestamp": "02:16:00",
+          "text_en": "Page after page. Day after day. Week after week. He read them again and again. He learned them well.",
+          "translation_ar": "صفحة بعد صفحة، يوماً بعد يوم، وأسبوعاً بعد أسبوع. قرأها مراراً وتكراراً، وتعلّمها جيداً.",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Did he read the books again and again?",
+              "question_ar": "هل قرأ الكتب مراراً وتكراراً؟",
+              "answer_en": "Yes, he read them again and again.",
+              "answer_ar": "نعم، قرأها مراراً وتكراراً."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Did he read one page or page after page?",
+              "question_ar": "هل قرأ صفحة واحدة أم صفحة تلو الأخرى؟",
+              "answer_en": "Page after page, day after day.",
+              "answer_ar": "صفحة تلو الأخرى، يوماً بعد يوم."
+            },
+            {
+              "type": "wh",
+              "question_en": "How well did he learn them?",
+              "question_ar": "إلى أي مدى تعلّمها؟",
+              "answer_en": "He learned them well.",
+              "answer_ar": "تعلّمها جيداً."
+            }
+          ]
+        },
+        {
+          "section_id": 9,
+          "timestamp": "02:18:00",
+          "text_en": "Something new started inside him. He wanted to be a lawyer. It was not fast. He borrowed more books and kept studying.",
+          "translation_ar": "بدأ شيء جديد ينمو داخله: أراد أن يصبح محامياً. لم يكن الأمر سريعاً؛ استعار المزيد من الكتب واستمر في الدراسة.",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Did something new start inside him?",
+              "question_ar": "هل بدأ شيء جديد داخله؟",
+              "answer_en": "Yes, something new started inside him.",
+              "answer_ar": "نعم، بدأ شيء جديد داخله."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Did he want to be a lawyer or a shop owner?",
+              "question_ar": "هل أراد أن يصبح محامياً أم صاحب متجر؟",
+              "answer_en": "He wanted to be a lawyer.",
+              "answer_ar": "أراد أن يصبح محامياً."
+            },
+            {
+              "type": "wh",
+              "question_en": "What did he borrow?",
+              "question_ar": "ماذا استعار؟",
+              "answer_en": "He borrowed more books.",
+              "answer_ar": "استعار المزيد من الكتب."
+            }
+          ]
+        },
+        {
+          "section_id": 10,
+          "timestamp": "02:20:01",
+          "text_en": "A few years later, he became a lawyer. Later still, he became the president of the United States. Read that number again: 50 cents.",
+          "translation_ar": "بعد بضع سنوات أصبح محامياً، وبعدها بسنوات أصبح رئيس الولايات المتحدة الأمريكية! اقرأ ذلك الرقم مرة أخرى: 50 سنتاً.",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Did he become a lawyer?",
+              "question_ar": "هل أصبح محامياً؟",
+              "answer_en": "Yes, a few years later he became a lawyer.",
+              "answer_ar": "نعم، بعد بضع سنوات أصبح محامياً."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Did he become a teacher or the president?",
+              "question_ar": "هل أصبح معلماً أم الرئيس؟",
+              "answer_en": "He became the president of the United States.",
+              "answer_ar": "أصبح رئيس الولايات المتحدة."
+            },
+            {
+              "type": "wh",
+              "question_en": "What is that number?",
+              "question_ar": "ما هو ذلك الرقم؟",
+              "answer_en": "50 cents.",
+              "answer_ar": "50 سنتاً."
+            }
+          ]
+        },
+        {
+          "section_id": 11,
+          "timestamp": "02:21:56",
+          "text_en": "One old barrel. One old book. One new life. Why did it work? The book was not magic.",
+          "translation_ar": "برميل قديم واحد، كتاب قديم واحد، وحياة جديدة واحدة. لماذا نجح الأمر؟ لم يكن الكتاب سحراً.",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Was the book magic?",
+              "question_ar": "هل كان الكتاب سحرياً؟",
+              "answer_en": "No, the book was not magic.",
+              "answer_ar": "لا، الكتاب لم يكن سحرياً."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Was it one old life or one new life?",
+              "question_ar": "هل كانت حياة قديمة أم حياة جديدة؟",
+              "answer_en": "One old book, one new life.",
+              "answer_ar": "كتاب قديم واحد وحياة جديدة واحدة."
+            },
+            {
+              "type": "wh",
+              "question_en": "What was old?",
+              "question_ar": "ما الذي كان قديماً؟",
+              "answer_en": "One old barrel and one old book.",
+              "answer_ar": "برميل قديم واحد وكتاب قديم واحد."
+            }
+          ]
+        },
+        {
+          "section_id": 12,
+          "timestamp": "02:23:51",
+          "text_en": "He opened it every day, in every quiet hour. That was the magic. Maybe you have an old English book at home. It is waiting.",
+          "translation_ar": "كان يفتحه كل يوم، في كل ساعة هادئة؛ ذلك هو السحر. ربما لديك كتاب إنجليزية قديم في البيت — إنه ينتظرك.",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Did he open the book every day?",
+              "question_ar": "هل كان يفتح الكتاب كل يوم؟",
+              "answer_en": "Yes, he opened it every day in every quiet hour.",
+              "answer_ar": "نعم، كان يفتحه كل يوم في كل ساعة هادئة."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Do you have a new book or an old English book at home?",
+              "question_ar": "هل لديك كتاب جديد أم كتاب إنجليزية قديم في البيت؟",
+              "answer_en": "Maybe you have an old English book at home.",
+              "answer_ar": "ربما لديك كتاب إنجليزية قديم في البيت."
+            },
+            {
+              "type": "wh",
+              "question_en": "What was the magic?",
+              "question_ar": "ما الذي كان السحر الحقيقي؟",
+              "answer_en": "He opened it every day. That was the magic.",
+              "answer_ar": "أنه كان يفتحه كل يوم."
+            }
+          ]
+        },
+        {
+          "section_id": 13,
+          "timestamp": "02:25:52",
+          "text_en": "Go back to it. Open it today. Read one page. Then read one more page tomorrow and the next day.",
+          "translation_ar": "ارجع إليه، افتحه اليوم، اقرأ صفحة واحدة، ثم اقرأ صفحة أخرى غداً واليوم الذي يليه.",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Do you open the book today?",
+              "question_ar": "هل تفتح الكتاب اليوم؟",
+              "answer_en": "Yes, open it today. Read one page.",
+              "answer_ar": "نعم، افتحه اليوم واقرأ صفحة واحدة."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Do you read one page or the whole book?",
+              "question_ar": "هل تقرأ صفحة واحدة أم الكتاب كله؟",
+              "answer_en": "Read one page.",
+              "answer_ar": "اقرأ صفحة واحدة."
+            },
+            {
+              "type": "wh",
+              "question_en": "When do you read one more page?",
+              "question_ar": "متى تقرأ صفحة إضافية؟",
+              "answer_en": "Read one more page tomorrow and the next day.",
+              "answer_ar": "اقرأ صفحة إضافية غداً واليوم الذي يليه."
+            }
+          ]
+        }
+      ],
+      "grammar_focus": {
+        "topic": "a / an / the (Articles)",
+        "explanation_ar": "تدرّبنا في هذه القصة على أدوات التعريف والتنكير (a / an / the) عند ذكر الاسم لأول مرة ثم عند الإشارة إليه مرة ثانية.",
+        "examples": [
+          "an old wooden barrel",
+          "Long ago, a young man ran a small shop.",
+          "The shop was in New Salem, a tiny American village.",
+          "One day, a traveler stopped his wagon at the shop."
+        ]
+      }
+    },
+    {
+      "id": 6,
+      "level": "A0",
+      "title_en": "Eight Dominoes",
+      "title_ar": "ثماني قطع دومينو",
+      "book_title": "The One Thing",
+      "book_author": "Gary Keller & Jay Papasan",
+      "video_start": "02:30:01",
+      "video_end": "02:58:10",
+      "words_practiced_in_video": 296,
+      "vocabulary": [
+        {
+          "word": "push",
+          "translation_ar": "يدفع"
+        },
+        {
+          "word": "small",
+          "translation_ar": "صغير"
+        },
+        {
+          "word": "big",
+          "translation_ar": "كبير"
+        },
+        {
+          "word": "line",
+          "translation_ar": "صف / خط"
+        },
+        {
+          "word": "tall",
+          "translation_ar": "طويل"
+        },
+        {
+          "word": "fall",
+          "translation_ar": "يسقط"
+        },
+        {
+          "word": "last",
+          "translation_ar": "أخير"
+        },
+        {
+          "word": "domino",
+          "translation_ar": "قطعة دومينو"
+        },
+        {
+          "word": "picture",
+          "translation_ar": "صورة"
+        },
+        {
+          "word": "science",
+          "translation_ar": "علم"
+        }
+      ],
+      "sections": [
+        {
+          "section_id": 1,
+          "timestamp": "02:30:32",
+          "text_en": "One domino. One small push. One loud fall. You know dominoes. You stand them up in a long line.",
+          "translation_ar": "قطعة دومينو واحدة، دفعة صغيرة واحدة، وسقطة واحدة مدوية. أنت تعرف قطع الدومينو؛ توقفها في صف طويل.",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Is it one small push?",
+              "question_ar": "هل هي دفعة صغيرة واحدة؟",
+              "answer_en": "Yes, one domino, one small push, one loud fall.",
+              "answer_ar": "نعم، قطعة دومينو واحدة، دفعة صغيرة واحدة، وسقطة مدوية."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Do you stand dominoes in a line or in a box?",
+              "question_ar": "هل توقف قطع الدومينو في صف أم في صندوق؟",
+              "answer_en": "You stand them up in a long line.",
+              "answer_ar": "توقفها في صف طويل."
+            },
+            {
+              "type": "wh",
+              "question_en": "What do you know?",
+              "question_ar": "ماذا تعرف؟",
+              "answer_en": "You know dominoes.",
+              "answer_ar": "أنت تعرف الدومينو."
+            }
+          ]
+        },
+        {
+          "section_id": 2,
+          "timestamp": "02:32:41",
+          "text_en": "You push the first one. It falls on the next one, and so on. The One Thing tells a surprising story about dominoes.",
+          "translation_ar": "تدفع القطعة الأولى، فتسقط على التالية، وهكذا دواليك. كتاب «الشيء الواحد» يروي قصة مدهشة عن الدومينو.",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Does the first domino fall on the next one?",
+              "question_ar": "هل تسقط قطعة الدومينو الأولى على التالية؟",
+              "answer_en": "Yes, it falls on the next one, and so on.",
+              "answer_ar": "نعم، تسقط على التالية وهكذا."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Do you push the first one or the last one?",
+              "question_ar": "هل تدفع الأولى أم الأخيرة؟",
+              "answer_en": "You push the first one.",
+              "answer_ar": "تدفع الأولى."
+            },
+            {
+              "type": "wh",
+              "question_en": "What does The One Thing tell?",
+              "question_ar": "ماذا يروي كتاب «الشيء الواحد»؟",
+              "answer_en": "It tells a surprising story about dominoes.",
+              "answer_ar": "يروي قصة مدهشة عن الدومينو."
+            }
+          ]
+        },
+        {
+          "section_id": 3,
+          "timestamp": "02:34:34",
+          "text_en": "It starts with a scientist, a man named Lorne Whitehead. He found an amazing fact about dominoes.",
+          "translation_ar": "تبدأ القصة بعالم اسمه لورن وايتهيد، اكتشف حقيقة مذهلة عن الدومينو.",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Does the story start with a scientist?",
+              "question_ar": "هل تبدأ القصة بعالم؟",
+              "answer_en": "Yes, it starts with a scientist, a man named Lorne Whitehead.",
+              "answer_ar": "نعم، تبدأ بعالم اسمه لورن وايتهيد."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Did he find a small fact or an amazing fact?",
+              "question_ar": "هل وجد حقيقة صغيرة أم حقيقة مذهلة؟",
+              "answer_en": "He found an amazing fact about dominoes.",
+              "answer_ar": "وجد حقيقة مذهلة عن الدومينو."
+            },
+            {
+              "type": "wh",
+              "question_en": "What was the scientist's name?",
+              "question_ar": "ما اسم العالم؟",
+              "answer_en": "A man named Lorne Whitehead.",
+              "answer_ar": "رجل اسمه لورن وايتهيد."
+            }
+          ]
+        },
+        {
+          "section_id": 4,
+          "timestamp": "02:36:22",
+          "text_en": "He wrote about it in a science paper. A domino can push over a bigger domino.",
+          "translation_ar": "كتب عن ذلك في ورقة علمية: يمكن لقطعة دومينو أن تُسقط قطعة أكبر منها.",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Can a domino push over a bigger domino?",
+              "question_ar": "هل يمكن لقطعة دومينو أن تسقط قطعة أكبر منها؟",
+              "answer_en": "Yes, a domino can push over a bigger domino.",
+              "answer_ar": "نعم، يمكنها إسقاط قطعة أكبر منها."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Did he write about it in a science paper or in a story book?",
+              "question_ar": "هل كتب عنها في ورقة علمية أم في كتاب قصص؟",
+              "answer_en": "He wrote about it in a science paper.",
+              "answer_ar": "كتب عنها في ورقة علمية."
+            },
+            {
+              "type": "wh",
+              "question_en": "What can a domino push over?",
+              "question_ar": "ماذا يمكن لقطعة الدومينو أن تسقط؟",
+              "answer_en": "A domino can push over a bigger domino.",
+              "answer_ar": "يمكنها إسقاط قطعة دومينو أكبر منها."
+            }
+          ]
+        },
+        {
+          "section_id": 5,
+          "timestamp": "02:38:01",
+          "text_en": "Not just a little bigger — about 50% bigger! So each domino can knock down a bigger one. In 2001, a science museum in San Francisco tested it.",
+          "translation_ar": "ليس أكبر بقليل فقط — بل أكبر بحوالي 50%! لذلك يمكن لكل قطعة أن تسقط قطعة أكبر. في عام 2001، اختبر متحف علوم في سان فرانسيسكو هذه الفكرة.",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Is it just a little bigger?",
+              "question_ar": "هل هي أكبر بقليل فقط؟",
+              "answer_en": "No, it is about 50% bigger.",
+              "answer_ar": "لا، هي أكبر بحوالي 50%."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Did a science museum or a school test it?",
+              "question_ar": "هل اختبرها متحف علوم أم مدرسة؟",
+              "answer_en": "A science museum in San Francisco tested it.",
+              "answer_ar": "متحف علوم في سان فرانسيسكو اختبرها."
+            },
+            {
+              "type": "wh",
+              "question_en": "When did the museum test it?",
+              "question_ar": "متى اختبرها المتحف؟",
+              "answer_en": "In 2001, a science museum tested it.",
+              "answer_ar": "في عام 2001 اختبرها متحف العلوم."
+            }
+          ]
+        },
+        {
+          "section_id": 6,
+          "timestamp": "02:40:00",
+          "text_en": "They made eight dominoes from wood. Each one was bigger than the last. The first domino was tiny, the size of your finger.",
+          "translation_ar": "صنعوا ثماني قطع دومينو من الخشب، كل واحدة أكبر من التي قبلها. القطعة الأولى كانت صغيرة جداً بحجم إصبعك.",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Did they make eight dominoes?",
+              "question_ar": "هل صنعوا ثماني قطع دومينو؟",
+              "answer_en": "Yes, they made eight dominoes from wood.",
+              "answer_ar": "نعم، صنعوا ثماني قطع دومينو من الخشب."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Was each one bigger or smaller than the last?",
+              "question_ar": "هل كانت كل قطعة أكبر أم أصغر من السابقة؟",
+              "answer_en": "Each one was bigger than the last.",
+              "answer_ar": "كانت كل واحدة أكبر من السابقة."
+            },
+            {
+              "type": "wh",
+              "question_en": "How big was the first domino?",
+              "question_ar": "كم كان حجم قطعة الدومينو الأولى؟",
+              "answer_en": "The first domino was tiny, the size of your finger.",
+              "answer_ar": "كانت صغيرة جداً بحجم إصبعك."
+            }
+          ]
+        },
+        {
+          "section_id": 7,
+          "timestamp": "02:41:53",
+          "text_en": "The last domino was almost 1 meter tall. That is as tall as a small child.",
+          "translation_ar": "القطعة الأخيرة كان طولها قرابة المتر الواحد — بطول طفل صغير.",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Was the last domino almost 1 meter tall?",
+              "question_ar": "هل كان طول القطعة الأخيرة قرابة متر واحد؟",
+              "answer_en": "Yes, the last domino was almost 1 meter tall.",
+              "answer_ar": "نعم، كان طولها قرابة المتر الواحد."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Is that as tall as a small child or a big house?",
+              "question_ar": "هل هذا بطول طفل صغير أم منزل كبير؟",
+              "answer_en": "That is as tall as a small child.",
+              "answer_ar": "بطول طفل صغير."
+            },
+            {
+              "type": "wh",
+              "question_en": "How tall was the last domino?",
+              "question_ar": "كم كان طول القطعة الأخيرة؟",
+              "answer_en": "The last domino was almost 1 meter tall.",
+              "answer_ar": "قرابة متر واحد."
+            }
+          ]
+        },
+        {
+          "section_id": 8,
+          "timestamp": "02:43:42",
+          "text_en": "Then someone gave the first domino a very small push. Tick! The small one fell — and the next, and the next.",
+          "translation_ar": "ثم دفع أحدهم القطعة الأولى دفعة صغيرة جداً. تك! سقطت الصغيرة، ثم التالية، ثم التالية.",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Was the first push very small?",
+              "question_ar": "هل كانت الدفعة الأولى صغيرة جداً؟",
+              "answer_en": "Yes, someone gave the first domino a very small push.",
+              "answer_ar": "نعم، دفع أحدهم القطعة الأولى دفعة صغيرة جداً."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Did the small one fall or stand?",
+              "question_ar": "هل سقطت الصغيرة أم بقيت واقفة؟",
+              "answer_en": "The small one fell.",
+              "answer_ar": "الصغيرة سقطت."
+            },
+            {
+              "type": "wh",
+              "question_en": "What fell after the small one?",
+              "question_ar": "ماذا سقط بعد القطعة الصغيرة؟",
+              "answer_en": "Then the next, and the next.",
+              "answer_ar": "ثم التالية، ثم التالية."
+            }
+          ]
+        },
+        {
+          "section_id": 9,
+          "timestamp": "02:45:34",
+          "text_en": "Each fall was bigger and louder than the one before. Then the last big domino fell: SLAM!",
+          "translation_ar": "كانت كل سقطة أكبر وأعلى صوتاً من التي قبلها. ثم سقطت آخر قطعة كبيرة: بوم!",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Was each fall bigger than the one before?",
+              "question_ar": "هل كانت كل سقطة أكبر من التي قبلها؟",
+              "answer_en": "Yes, each fall was bigger and louder than the one before.",
+              "answer_ar": "نعم، كانت كل سقطة أكبر وأعلى صوتاً."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Did the last big domino fall or stand?",
+              "question_ar": "هل سقطت القطعة الكبيرة الأخيرة أم وقفت؟",
+              "answer_en": "Then the last big domino fell.",
+              "answer_ar": "سقطت القطعة الكبيرة الأخيرة."
+            },
+            {
+              "type": "wh",
+              "question_en": "What sound did it make?",
+              "question_ar": "ما الصوت الذي أصدرته؟",
+              "answer_en": "Slam!",
+              "answer_ar": "صوت ارتطام قوي (Slam)!"
+            }
+          ]
+        },
+        {
+          "section_id": 10,
+          "timestamp": "02:47:20",
+          "text_en": "A tiny push knocked down something almost 1 meter tall. Then the book asks you to imagine more dominoes.",
+          "translation_ar": "دفعة صغيرة جداً أسقطت شيئاً بطول متر تقريباً. ثم يطلب منك الكتاب أن تتخيل المزيد من قطع الدومينو.",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Did a tiny push knock down something tall?",
+              "question_ar": "هل أسقطت دفعة صغيرة شيئاً طويلاً؟",
+              "answer_en": "Yes, a tiny push knocked down something almost 1 meter tall.",
+              "answer_ar": "نعم، أسقطت شيئاً بطول متر تقريباً."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Does the book ask you to imagine more dominoes or fewer dominoes?",
+              "question_ar": "هل يطلب الكتاب تخيّل قطع أكثر أم أقل؟",
+              "answer_en": "The book asks you to imagine more dominoes.",
+              "answer_ar": "يطلب تخيّل المزيد من قطع الدومينو."
+            },
+            {
+              "type": "wh",
+              "question_en": "What does the book ask you?",
+              "question_ar": "ماذا يطلب منك الكتاب؟",
+              "answer_en": "It asks you to imagine more dominoes.",
+              "answer_ar": "يطلب منك أن تتخيل المزيد من قطع الدومينو."
+            }
+          ]
+        },
+        {
+          "section_id": 11,
+          "timestamp": "02:49:25",
+          "text_en": "In that picture, the line of dominoes reaches the moon. That is only a picture in the mind. I think the real test is more useful.",
+          "translation_ar": "في تلك الصورة التخيلية، يصل صف الدومينو إلى القمر. تلك مجرد صورة في الخيال، وأعتقد أن التجربة الحقيقية أكثر فائدة.",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Does the line of dominoes reach the moon in that picture?",
+              "question_ar": "هل يصل صف الدومينو إلى القمر في تلك الصورة؟",
+              "answer_en": "Yes, in that picture the line of dominoes reaches the moon.",
+              "answer_ar": "نعم، في تلك الصورة يصل إلى القمر."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Is that picture real or only a picture in the mind?",
+              "question_ar": "هل تلك الصورة حقيقية أم مجرد خيال؟",
+              "answer_en": "That is only a picture in the mind.",
+              "answer_ar": "هي مجرد صورة في الخيال."
+            },
+            {
+              "type": "wh",
+              "question_en": "What is more useful?",
+              "question_ar": "ما الأكثر فائدة؟",
+              "answer_en": "The real test is more useful.",
+              "answer_ar": "التجربة الحقيقية أكثر فائدة."
+            }
+          ]
+        },
+        {
+          "section_id": 12,
+          "timestamp": "02:51:25",
+          "text_en": "The real test used only eight dominoes, and it still worked. So line up your small wins, one by one. Let each small win knock over a bigger one. Your first English domino can be a few new words.",
+          "translation_ar": "التجربة الحقيقية استخدمت ثماني قطع فقط ومع ذلك نجحت. لذا رتّب انتصاراتك الصغيرة واحداً تلو الآخر، ودع كل إنجاز صغير يُسقط إنجازاً أكبر. أول قطعة دومينو في إنجليزيتك يمكن أن تكون بضع كلمات جديدة.",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Did the real test use only eight dominoes?",
+              "question_ar": "هل استخدمت التجربة الحقيقية ثماني قطع فقط؟",
+              "answer_en": "Yes, the real test used only eight dominoes.",
+              "answer_ar": "نعم، استخدمت ثماني قطع فقط."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Did it work or did it fail?",
+              "question_ar": "هل نجحت أم فشلت؟",
+              "answer_en": "It still worked.",
+              "answer_ar": "نجحت."
+            },
+            {
+              "type": "wh",
+              "question_en": "What can your first English domino be?",
+              "question_ar": "ماذا يمكن أن تكون أول قطعة دومينو في إنجليزيتك؟",
+              "answer_en": "It can be a few new words.",
+              "answer_ar": "يمكن أن تكون بضع كلمات جديدة."
+            }
+          ]
+        },
+        {
+          "section_id": 13,
+          "timestamp": "02:55:09",
+          "text_en": "Words push over sentences. Sentences push over a short talk. A short talk can push over your fear of speaking. So find your first small domino today, then give it a push.",
+          "translation_ar": "الكلمات تُسقط الجمل، والجمل تُسقط محادثة قصيرة، والمحادثة القصيرة قد تُسقط خوفك من التحدث. لذا ابحث عن أول قطعة دومينو صغيرة اليوم، ثم ادفعها.",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Do words push over sentences?",
+              "question_ar": "هل الكلمات تقود إلى الجمل؟",
+              "answer_en": "Yes, words push over sentences.",
+              "answer_ar": "نعم، الكلمات تُسقط الجمل."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Do you find your first small domino today or next year?",
+              "question_ar": "هل تجد أول قطعة دومينو اليوم أم السنة القادمة؟",
+              "answer_en": "Find your first small domino today.",
+              "answer_ar": "جد أول قطعة دومينو صغيرة اليوم."
+            },
+            {
+              "type": "wh",
+              "question_en": "What can a short talk push over?",
+              "question_ar": "ماذا يمكن لمحادثة قصيرة أن تسقط؟",
+              "answer_en": "A short talk can push over your fear of speaking.",
+              "answer_ar": "يمكنها إسقاط خوفك من التحدث."
+            }
+          ]
+        }
+      ],
+      "grammar_focus": {
+        "topic": "Plural Nouns",
+        "explanation_ar": "تدرّبنا في هذه القصة على صيغة الجمع في الأسماء الإنجليزية (مثل: dominoes, wins, words, sentences).",
+        "examples": [
+          "You know dominoes.",
+          "They made eight dominoes from wood.",
+          "In that picture, the line of dominoes reaches the moon.",
+          "So line up your small wins, one by one."
+        ]
+      }
+    },
+    {
+      "id": 7,
+      "level": "A0",
+      "title_en": "The Calf",
+      "title_ar": "العجل الصغير",
+      "book_title": "How to Win Friends and Influence People",
+      "book_author": "Dale Carnegie",
+      "video_start": "03:44:40",
+      "video_end": "04:11:20",
+      "words_practiced_in_video": 37,
+      "vocabulary": [
+        {
+          "word": "calf",
+          "translation_ar": "عجل صغير"
+        },
+        {
+          "word": "want",
+          "translation_ar": "يريد"
+        },
+        {
+          "word": "pull",
+          "translation_ar": "يسحب"
+        },
+        {
+          "word": "animal",
+          "translation_ar": "حيوان"
+        },
+        {
+          "word": "baby",
+          "translation_ar": "صغير / رضيع"
+        },
+        {
+          "word": "finger",
+          "translation_ar": "إصبع"
+        },
+        {
+          "word": "slowly",
+          "translation_ar": "ببطء"
+        },
+        {
+          "word": "think",
+          "translation_ar": "يفكر"
+        },
+        {
+          "word": "mother",
+          "translation_ar": "أم"
+        },
+        {
+          "word": "step",
+          "translation_ar": "خطوة"
+        }
+      ],
+      "sections": [
+        {
+          "section_id": 1,
+          "timestamp": "03:45:10",
+          "text_en": "A young cow, a calf, stands in a quiet field. Near it is a barn, a house for animals. Two people want the calf to go into the barn.",
+          "translation_ar": "بقرة صغيرة (عجل) تقف في حقل هادئ. بالقرب منها حظيرة، أي بيت للحيوانات. شخصان يريدان أن يدخل العجل إلى الحظيرة.",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Is the calf in a quiet field?",
+              "question_ar": "هل العجل في حقل هادئ؟",
+              "answer_en": "Yes, a young cow, a calf, stands in a quiet field.",
+              "answer_ar": "نعم، عجل صغير يقف في حقل هادئ."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Is a barn a house for animals or a house for people?",
+              "question_ar": "هل الحظيرة بيت للحيوانات أم بيت للناس؟",
+              "answer_en": "A barn is a house for animals.",
+              "answer_ar": "الحظيرة بيت للحيوانات."
+            },
+            {
+              "type": "wh",
+              "question_en": "What do two people want?",
+              "question_ar": "ماذا يريد الشخصان؟",
+              "answer_en": "They want the calf to go into the barn.",
+              "answer_ar": "يريدان أن يدخل العجل إلى الحظيرة."
+            }
+          ]
+        },
+        {
+          "section_id": 2,
+          "timestamp": "03:47:20",
+          "text_en": "One is Ralph Waldo Emerson, a famous American writer. The other person is his son. Emerson stands behind the calf. He pushes.",
+          "translation_ar": "أحدهما هو رالف والدو إيمرسون، وهو كاتب أمريكي مشهور. الشخص الآخر هو ابنه. يقف إيمرسون خلف العجل ويدفعه.",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Is Emerson a famous writer?",
+              "question_ar": "هل إيمرسون كاتب مشهور؟",
+              "answer_en": "Yes, he is a famous American writer.",
+              "answer_ar": "نعم، هو كاتب أمريكي مشهور."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Does he push or pull?",
+              "question_ar": "هل هو يدفع أم يسحب؟",
+              "answer_en": "He pushes.",
+              "answer_ar": "هو يدفع."
+            },
+            {
+              "type": "wh",
+              "question_en": "Who is the other person?",
+              "question_ar": "من هو الشخص الآخر؟",
+              "answer_en": "The other person is his son.",
+              "answer_ar": "الشخص الآخر هو ابنه."
+            }
+          ]
+        },
+        {
+          "section_id": 3,
+          "timestamp": "03:49:12",
+          "text_en": "His son stands in front of the calf. He pulls. They push. They pull. They push again. The calf does not move.",
+          "translation_ar": "يقف ابنه أمام العجل ويسحبه. يدفعان، يسحبان، ويدفعان مجدداً — لكن العجل لا يتحرك.",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Does his son pull?",
+              "question_ar": "هل يسحب ابنه العجل؟",
+              "answer_en": "Yes, he pulls.",
+              "answer_ar": "نعم، هو يسحبه."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Does the calf move or does it stay?",
+              "question_ar": "هل يتحرك العجل أم يبقى مكانه؟",
+              "answer_en": "The calf does not move.",
+              "answer_ar": "العجل لا يتحرك."
+            },
+            {
+              "type": "wh",
+              "question_en": "Where does his son stand?",
+              "question_ar": "أين يقف ابنه؟",
+              "answer_en": "He stands in front of the calf.",
+              "answer_ar": "يقف أمام العجل."
+            }
+          ]
+        },
+        {
+          "section_id": 4,
+          "timestamp": "03:50:55",
+          "text_en": "It puts its legs hard into the ground. It wants to stay. Think for a moment: how can you get the calf inside?",
+          "translation_ar": "يثبت العجل أرجله بقوة في الأرض، لأنه يريد البقاء. فكّر لحظة: كيف يمكنك إدخال العجل إلى الداخل؟",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Does the calf want to stay?",
+              "question_ar": "هل يريد العجل البقاء؟",
+              "answer_en": "Yes, it wants to stay.",
+              "answer_ar": "نعم، يريد البقاء."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Does it put its legs into the ground or into the barn?",
+              "question_ar": "هل يثبت أرجله في الأرض أم داخل الحظيرة؟",
+              "answer_en": "It puts its legs hard into the ground.",
+              "answer_ar": "يثبت أرجله بقوة في الأرض."
+            },
+            {
+              "type": "wh",
+              "question_en": "What do you think about for a moment?",
+              "question_ar": "في ماذا تفكر للحظة؟",
+              "answer_en": "How can you get the calf inside?",
+              "answer_ar": "كيف يمكنك إدخال العجل إلى الداخل؟"
+            }
+          ]
+        },
+        {
+          "section_id": 5,
+          "timestamp": "03:52:42",
+          "text_en": "Push harder? Pull harder? Bring more men? Most of us think like this: more power, more pushing.",
+          "translation_ar": "تدفع بقوة أكبر؟ تسحب بقوة أكبر؟ تحضر رجالاً أكثر؟ معظمنا يفكر هكذا: قوة أكثر ودفع أكثر.",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Do most of us think like this?",
+              "question_ar": "هل معظمنا يفكر بهذه الطريقة؟",
+              "answer_en": "Yes, most of us think like this.",
+              "answer_ar": "نعم، معظمنا يفكر هكذا."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Do we want more power or less power?",
+              "question_ar": "هل نريد قوة أكثر أم أقل؟",
+              "answer_en": "More power, more pushing.",
+              "answer_ar": "قوة أكثر ودفع أكثر."
+            },
+            {
+              "type": "wh",
+              "question_en": "What do most of us try?",
+              "question_ar": "ماذا يحاول معظمنا فعله؟",
+              "answer_en": "Push harder, pull harder, bring more men.",
+              "answer_ar": "الدفع بقوة أكبر، السحب أكثر، وجلب رجال أكثر."
+            }
+          ]
+        },
+        {
+          "section_id": 6,
+          "timestamp": "03:54:40",
+          "text_en": "Then a woman from the house sees them. She works for the family. She does not push. She does not pull.",
+          "translation_ar": "ثم تراهما امرأة من المنزل تعمل لدى العائلة. هي لا تدفع ولا تسحب.",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Does a woman from the house see them?",
+              "question_ar": "هل تراهما امرأة من المنزل؟",
+              "answer_en": "Yes, a woman from the house sees them.",
+              "answer_ar": "نعم، امرأة من المنزل تراهما."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Does she push or does she not push?",
+              "question_ar": "هل تدفع أم لا تدفع؟",
+              "answer_en": "She does not push. She does not pull.",
+              "answer_ar": "هي لا تدفع ولا تسحب."
+            },
+            {
+              "type": "wh",
+              "question_en": "Who does she work for?",
+              "question_ar": "لدى من تعمل؟",
+              "answer_en": "She works for the family.",
+              "answer_ar": "تعمل لدى العائلة."
+            }
+          ]
+        },
+        {
+          "section_id": 7,
+          "timestamp": "03:56:15",
+          "text_en": "She thinks about a different question: what does the calf want? A calf is a baby. A baby wants to drink from its mother.",
+          "translation_ar": "تفكر في سؤال مختلف: ماذا يريد العجل؟ العجل صغير، والصغير يريد أن يرضع من أمه.",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Is a calf a baby?",
+              "question_ar": "هل العجل صغير؟",
+              "answer_en": "Yes, a calf is a baby.",
+              "answer_ar": "نعم، العجل صغير."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Does a baby want its mother or a barn?",
+              "question_ar": "هل يريد الصغير أمه أم الحظيرة؟",
+              "answer_en": "A baby wants to drink from its mother.",
+              "answer_ar": "يريد الصغير أن يشرب من أمه."
+            },
+            {
+              "type": "wh",
+              "question_en": "What does she think about?",
+              "question_ar": "في ماذا تفكر؟",
+              "answer_en": "She thinks about a different question: what does the calf want?",
+              "answer_ar": "تفكر في سؤال مختلف: ماذا يريد العجل؟"
+            }
+          ]
+        },
+        {
+          "section_id": 8,
+          "timestamp": "03:58:02",
+          "text_en": "She puts her finger in the calf's mouth. The calf starts to suck. She walks slowly. The calf follows her finger.",
+          "translation_ar": "تضع إصبعها في فم العجل، فيبدأ بالرضاعة. تمشي ببطء، فيتبع العجل إصبعها.",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Does she put her finger in the calf's mouth?",
+              "question_ar": "هل تضع إصبعها في فم العجل؟",
+              "answer_en": "Yes, she puts her finger in the calf's mouth.",
+              "answer_ar": "نعم، تضع إصبعها في فم العجل."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Does she walk fast or slowly?",
+              "question_ar": "هل تمشي بسرعة أم ببطء؟",
+              "answer_en": "She walks slowly.",
+              "answer_ar": "تمشي ببطء."
+            },
+            {
+              "type": "wh",
+              "question_en": "What does the calf follow?",
+              "question_ar": "ماذا يتبع العجل؟",
+              "answer_en": "The calf follows her finger.",
+              "answer_ar": "يتبع العجل إصبعها."
+            }
+          ]
+        },
+        {
+          "section_id": 9,
+          "timestamp": "03:59:55",
+          "text_en": "Step by step, the calf walks into the barn. It is easy — no pushing, no pulling.",
+          "translation_ar": "خطوة بخطوة، يدخل العجل إلى الحظيرة. الأمر سهل؛ بلا دفع ولا سحب.",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Does the calf walk into the barn?",
+              "question_ar": "هل يدخل العجل إلى الحظيرة؟",
+              "answer_en": "Yes, step by step, the calf walks into the barn.",
+              "answer_ar": "نعم، خطوة بخطوة يدخل إلى الحظيرة."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Is it easy or hard?",
+              "question_ar": "هل الأمر سهل أم صعب؟",
+              "answer_en": "It is easy.",
+              "answer_ar": "الأمر سهل."
+            },
+            {
+              "type": "wh",
+              "question_en": "How does the calf walk into the barn?",
+              "question_ar": "كيف يدخل العجل إلى الحظيرة؟",
+              "answer_en": "Step by step.",
+              "answer_ar": "خطوة بخطوة."
+            }
+          ]
+        },
+        {
+          "section_id": 10,
+          "timestamp": "04:01:37",
+          "text_en": "Emerson and his son forget one thing. They think only about what they want. The calf thinks only about what it wants: it wants its mother.",
+          "translation_ar": "ينسى إيمرسون وابنه شيئاً واحداً: يفكران فقط فيما يريدانه هما. أما العجل فيفكر فقط فيما يريده هو: يريد أمه.",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Do Emerson and his son forget one thing?",
+              "question_ar": "هل ينسى إيمرسون وابنه شيئاً واحداً؟",
+              "answer_en": "Yes, Emerson and his son forget one thing.",
+              "answer_ar": "نعم، ينسيان شيئاً واحداً."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Does the calf want its mother or the barn?",
+              "question_ar": "هل يريد العجل أمه أم الحظيرة؟",
+              "answer_en": "It wants its mother.",
+              "answer_ar": "يريد أمه."
+            },
+            {
+              "type": "wh",
+              "question_en": "What do they think about?",
+              "question_ar": "في ماذا يفكران؟",
+              "answer_en": "They think only about what they want.",
+              "answer_ar": "يفكران فقط فيما يريدانه."
+            }
+          ]
+        },
+        {
+          "section_id": 11,
+          "timestamp": "04:03:35",
+          "text_en": "Dale Carnegie puts this little story in a famous book. The book is How to Win Friends and Influence People.",
+          "translation_ar": "وضع ديل كارنيجي هذه القصة الصغيرة في كتاب مشهور هو «كيف تكسب الأصدقاء وتؤثر في الناس».",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Does Dale Carnegie put this story in a book?",
+              "question_ar": "هل وضع ديل كارنيجي هذه القصة في كتاب؟",
+              "answer_en": "Yes, he puts this little story in a famous book.",
+              "answer_ar": "نعم، وضعها في كتاب مشهور."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Is it a little story or a long story?",
+              "question_ar": "هل هي قصة قصيرة أم طويلة؟",
+              "answer_en": "It is a little story.",
+              "answer_ar": "هي قصة قصيرة."
+            },
+            {
+              "type": "wh",
+              "question_en": "What is the book?",
+              "question_ar": "ما هو الكتاب؟",
+              "answer_en": "The book is How to Win Friends and Influence People.",
+              "answer_ar": "الكتاب هو «كيف تكسب الأصدقاء وتؤثر في الناس»."
+            }
+          ]
+        },
+        {
+          "section_id": 12,
+          "timestamp": "04:05:12",
+          "text_en": "His point is not about animals; it is about people. When you push people, they push back. Start with what they want.",
+          "translation_ar": "فكرته ليست عن الحيوانات، بل عن الناس. عندما تدفع الناس يدفعونك للخلف؛ لذلك ابدأ بما يريدونه هم.",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Is his point about animals?",
+              "question_ar": "هل فكرته عن الحيوانات؟",
+              "answer_en": "No, his point is not about animals. It is about people.",
+              "answer_ar": "لا، فكرته عن الناس."
+            },
+            {
+              "type": "either_or",
+              "question_en": "When you push people, do they push back or come with you?",
+              "question_ar": "عندما تدفع الناس، هل يقاومونك أم يأتون معك؟",
+              "answer_en": "When you push people, they push back.",
+              "answer_ar": "عندما تدفعهم، يدفعونك للخلف."
+            },
+            {
+              "type": "wh",
+              "question_en": "What do you start with?",
+              "question_ar": "بماذا تبدأ؟",
+              "answer_en": "Start with what they want.",
+              "answer_ar": "ابدأ بما يريدونه."
+            }
+          ]
+        },
+        {
+          "section_id": 13,
+          "timestamp": "04:07:05",
+          "text_en": "Maybe you want a friend to practice English with you. Don't ask: \"How can I make him do it?\"",
+          "translation_ar": "ربما تريد من صديق أن يمارس الإنجليزية معك. لا تسأل: «كيف أُجبره على ذلك؟»",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Do you want a friend to practice English with you?",
+              "question_ar": "هل تريد صديقاً يمارس الإنجليزية معك؟",
+              "answer_en": "Yes, maybe you want a friend to practice English with you.",
+              "answer_ar": "نعم، ربما تريد صديقاً يمارس معك الإنجليزية."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Do you ask how to make him do it or what he wants?",
+              "question_ar": "هل تسأل كيف تجبره أم ماذا يريد؟",
+              "answer_en": "Don't ask: How can I make him do it?",
+              "answer_ar": "لا تسأل كيف أجبره على ذلك."
+            },
+            {
+              "type": "wh",
+              "question_en": "What don't you ask?",
+              "question_ar": "ما الذي لا تسأله؟",
+              "answer_en": "Don't ask: How can I make him do it?",
+              "answer_ar": "لا تسأل: كيف أجعله يفعل ذلك؟"
+            }
+          ]
+        },
+        {
+          "section_id": 14,
+          "timestamp": "04:08:40",
+          "text_en": "Ask: \"What does he want?\" A better job? A trip abroad? Start from what he wants, then walk slowly, step by step, like the woman.",
+          "translation_ar": "اسأل: «ماذا يريد هو؟» وظيفة أفضل؟ سفرة إلى الخارج؟ ابدأ مما يريده، ثم امشِ ببطء خطوة بخطوة مثل تلك المرأة.",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Do you ask what he wants?",
+              "question_ar": "هل تسأل ماذا يريد؟",
+              "answer_en": "Yes, ask: What does he want?",
+              "answer_ar": "نعم، اسأل ماذا يريد."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Do you walk fast or slowly, step by step?",
+              "question_ar": "هل تمشي بسرعة أم ببطء خطوة بخطوة؟",
+              "answer_en": "Walk slowly, step by step, like the woman.",
+              "answer_ar": "امشِ ببطء خطوة بخطوة مثل المرأة."
+            },
+            {
+              "type": "wh",
+              "question_en": "What does he maybe want?",
+              "question_ar": "ماذا قد يريد؟",
+              "answer_en": "A better job, a trip abroad.",
+              "answer_ar": "وظيفة أفضل، أو سفرة إلى الخارج."
+            }
+          ]
+        }
+      ],
+      "grammar_focus": {
+        "topic": "Subject Pronouns (he / they / it)",
+        "explanation_ar": "تدرّبنا في هذه القصة على ضمائر الفاعل وكيفية استخدامها مع الأفعال في المضارع البسيط.",
+        "examples": [
+          "He pushes.",
+          "He pulls.",
+          "They push.",
+          "It wants to stay."
+        ]
+      }
+    },
+    {
+      "id": 8,
+      "level": "A0",
+      "title_en": "The Hard Thing Rule",
+      "title_ar": "قاعدة الشيء الصعب",
+      "book_title": "Grit",
+      "book_author": "Angela Duckworth",
+      "video_start": "04:12:47",
+      "video_end": "04:40:20",
+      "words_practiced_in_video": 320,
+      "vocabulary": [
+        {
+          "word": "hard",
+          "translation_ar": "صعب"
+        },
+        {
+          "word": "thing",
+          "translation_ar": "شيء"
+        },
+        {
+          "word": "bad day",
+          "translation_ar": "يوم سيئ"
+        },
+        {
+          "word": "rule",
+          "translation_ar": "قاعدة"
+        },
+        {
+          "word": "stop",
+          "translation_ar": "يتوقف"
+        },
+        {
+          "word": "part",
+          "translation_ar": "جزء"
+        },
+        {
+          "word": "daughter",
+          "translation_ar": "ابنة"
+        },
+        {
+          "word": "end",
+          "translation_ar": "نهاية"
+        },
+        {
+          "word": "tired",
+          "translation_ar": "متعب"
+        },
+        {
+          "word": "choose",
+          "translation_ar": "يختار"
+        }
+      ],
+      "sections": [
+        {
+          "section_id": 1,
+          "timestamp": "04:13:18",
+          "text_en": "One family has a rule. It is called the Hard Thing Rule. Angela Duckworth made it for her family. She writes about it in Grit.",
+          "translation_ar": "عائلة واحدة لديها قاعدة تُسمى «قاعدة الشيء الصعب». وضعتها أنجيلا داكوورث لعائلتها، وتكتب عنها في كتاب «العزيمة» (Grit).",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Does one family have a rule?",
+              "question_ar": "هل لدى عائلة واحدة قاعدة؟",
+              "answer_en": "Yes, one family has a rule.",
+              "answer_ar": "نعم، لدى عائلة واحدة قاعدة."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Did Angela Duckworth make it for her family or for her school?",
+              "question_ar": "هل وضعتها أنجيلا لعائلتها أم لمدرستها؟",
+              "answer_en": "Angela Duckworth made it for her family.",
+              "answer_ar": "وضعتها لعائلتها."
+            },
+            {
+              "type": "wh",
+              "question_en": "What is their rule called?",
+              "question_ar": "ماذا تُسمى قاعدتهم؟",
+              "answer_en": "It is called the Hard Thing Rule.",
+              "answer_ar": "تُسمى قاعدة الشيء الصعب."
+            }
+          ]
+        },
+        {
+          "section_id": 2,
+          "timestamp": "04:15:23",
+          "text_en": "Their rule has three parts. Everyone follows them. Part one: everyone must do one hard thing — mom and dad too.",
+          "translation_ar": "تتكون قاعدتهم من ثلاثة أجزاء، والجميع يلتزم بها. الجزء الأول: على كل شخص أن يمارس شيئاً صعباً واحداً — حتى الأم والأب.",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Does their rule have three parts?",
+              "question_ar": "هل قاعدتهم فيها ثلاثة أجزاء؟",
+              "answer_en": "Yes, their rule has three parts.",
+              "answer_ar": "نعم، فيها ثلاثة أجزاء."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Do mom and dad do a hard thing too or only the children?",
+              "question_ar": "هل يفعل الأم والأب شيئاً صعباً أيضاً أم الأطفال فقط؟",
+              "answer_en": "Everyone must do one hard thing, mom and dad too.",
+              "answer_ar": "الجميع، بما فيهم الأم والأب."
+            },
+            {
+              "type": "wh",
+              "question_en": "What is part one?",
+              "question_ar": "ما هو الجزء الأول؟",
+              "answer_en": "Everyone must do one hard thing.",
+              "answer_ar": "على كل شخص أن يمارس شيئاً صعباً واحداً."
+            }
+          ]
+        },
+        {
+          "section_id": 3,
+          "timestamp": "04:17:25",
+          "text_en": "A hard thing needs practice every day. It is not easy fun. The mother's hard thing is her research; she also does yoga.",
+          "translation_ar": "الشيء الصعب يحتاج إلى تمرين كل يوم، وهو ليس تسلية سهلة. الشيء الصعب للأم هو أبحاثها، وهي تمارس اليوغا أيضاً.",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Does a hard thing need practice every day?",
+              "question_ar": "هل يحتاج الشيء الصعب إلى تمرين كل يوم؟",
+              "answer_en": "Yes, a hard thing needs practice every day.",
+              "answer_ar": "نعم، يحتاج إلى تمرين كل يوم."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Is a hard thing easy fun or hard work?",
+              "question_ar": "هل الشيء الصعب تسلية سهلة أم عمل شاق؟",
+              "answer_en": "It is not easy fun.",
+              "answer_ar": "ليس تسلية سهلة."
+            },
+            {
+              "type": "wh",
+              "question_en": "What is the mother's hard thing?",
+              "question_ar": "ما هو الشيء الصعب للأم؟",
+              "answer_en": "Her hard thing is her research.",
+              "answer_ar": "الشيء الصعب لها هو أبحاثها."
+            }
+          ]
+        },
+        {
+          "section_id": 4,
+          "timestamp": "04:19:21",
+          "text_en": "The father's hard thing is his work; he also runs. One daughter picked her hard thing. She practiced it every day.",
+          "translation_ar": "الشيء الصعب للأب هو عمله، وهو يمارس الجري أيضاً. اختارت إحدى الابنتين الشيء الصعب الخاص بها، وتدرّبت عليه كل يوم.",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Is the father's hard thing his work?",
+              "question_ar": "هل الشيء الصعب للأب هو عمله؟",
+              "answer_en": "Yes, the father's hard thing is his work.",
+              "answer_ar": "نعم، هو عمله."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Did the daughter practice every day or once a month?",
+              "question_ar": "هل تدرّبت الابنة كل يوم أم مرة في الشهر؟",
+              "answer_en": "She practiced it every day.",
+              "answer_ar": "تدرّبت عليه كل يوم."
+            },
+            {
+              "type": "wh",
+              "question_en": "Who picked her hard thing?",
+              "question_ar": "من اختار الشيء الصعب؟",
+              "answer_en": "One daughter picked her hard thing.",
+              "answer_ar": "إحدى الابنتين اختارته بنفسها."
+            }
+          ]
+        },
+        {
+          "section_id": 5,
+          "timestamp": "04:21:10",
+          "text_en": "Part two: you cannot quit on a bad day. Wait for a natural stop. The end of a season is one.",
+          "translation_ar": "الجزء الثاني: لا يمكنك الانسحاب في يوم سيئ. انتظر نقطة توقف طبيعية، مثل نهاية الموسم.",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Can you quit on a bad day?",
+              "question_ar": "هل يمكنك الانسحاب في يوم سيئ؟",
+              "answer_en": "No, you cannot quit on a bad day.",
+              "answer_ar": "لا، لا يمكنك الانسحاب في يوم سيئ."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Do you wait for a bad day or a natural stop?",
+              "question_ar": "هل تنتظر يوماً سيئاً أم نقطة توقف طبيعية؟",
+              "answer_en": "Wait for a natural stop.",
+              "answer_ar": "تنتظر نقطة توقف طبيعية."
+            },
+            {
+              "type": "wh",
+              "question_en": "What is one natural stop?",
+              "question_ar": "ما مثال على نقطة التوقف الطبيعية؟",
+              "answer_en": "The end of the season is one.",
+              "answer_ar": "نهاية الموسم."
+            }
+          ]
+        },
+        {
+          "section_id": 6,
+          "timestamp": "04:22:55",
+          "text_en": "Maybe you are asking: \"What if I hate it? What if I am tired? What if the teacher is hard?\"",
+          "translation_ar": "ربما تسأل: «ماذا لو كرهت الأمر؟ ماذا لو كنت متعباً؟ ماذا لو كان المعلم صعباً؟»",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Are you maybe asking 'What if I hate it?'",
+              "question_ar": "هل قد تسأل «ماذا لو كرهت ذلك»؟",
+              "answer_en": "Yes, maybe you are asking what if I hate it.",
+              "answer_ar": "نعم، ربما تسأل ذلك."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Do you ask about a tired day or a happy day?",
+              "question_ar": "هل تسأل عن يوم متعب أم يوم سعيد؟",
+              "answer_en": "You ask what if I am tired.",
+              "answer_ar": "تسأل: ماذا لو كنت متعباً."
+            },
+            {
+              "type": "wh",
+              "question_en": "What else do you ask?",
+              "question_ar": "ماذا تسأل أيضاً؟",
+              "answer_en": "What if the teacher is hard?",
+              "answer_ar": "ماذا لو كان المعلم صعباً؟"
+            }
+          ]
+        },
+        {
+          "section_id": 7,
+          "timestamp": "04:24:35",
+          "text_en": "That is a bad day. Bad days are part of every hard thing. On a bad day, you go back and practice again.",
+          "translation_ar": "هذا مجرد يوم سيئ. الأيام السيئة جزء من كل شيء صعب. في اليوم السيئ، تعود وتتدرّب مجدداً.",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Is that a bad day?",
+              "question_ar": "هل هذا يوم سيئ؟",
+              "answer_en": "Yes, that is a bad day.",
+              "answer_ar": "نعم، هذا يوم سيئ."
+            },
+            {
+              "type": "either_or",
+              "question_en": "On a bad day, do you stop or go back and practice?",
+              "question_ar": "في اليوم السيئ، هل تتوقف أم تعود وتتدرّب؟",
+              "answer_en": "On a bad day, you go back and practice again.",
+              "answer_ar": "تعود وتتدرّب مجدداً."
+            },
+            {
+              "type": "wh",
+              "question_en": "What are bad days part of?",
+              "question_ar": "الأيام السيئة جزء من ماذا؟",
+              "answer_en": "Bad days are part of every hard thing.",
+              "answer_ar": "الأيام السيئة جزء من كل شيء صعب."
+            }
+          ]
+        },
+        {
+          "section_id": 8,
+          "timestamp": "04:26:20",
+          "text_en": "At the natural stop, you can think. Then you can change. Part three — many families forget this part.",
+          "translation_ar": "عند نقطة التوقف الطبيعية، يمكنك التفكير ثم التغيير. أما الجزء الثالث، فكثير من العائلات تنساه.",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Can you change at the natural stop?",
+              "question_ar": "هل يمكنك التغيير عند نقطة التوقف الطبيعية؟",
+              "answer_en": "Yes, at the natural stop you can think, then you can change.",
+              "answer_ar": "نعم، يمكنك التفكير ثم التغيير."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Do many families forget part three or part one?",
+              "question_ar": "هل تنسى كثير من العائلات الجزء الثالث أم الأول؟",
+              "answer_en": "Many families forget part three.",
+              "answer_ar": "تنسى الجزء الثالث."
+            },
+            {
+              "type": "wh",
+              "question_en": "What do many families forget?",
+              "question_ar": "ماذا تنسى كثير من العائلات؟",
+              "answer_en": "Many families forget part three.",
+              "answer_ar": "تنسى الجزء الثالث."
+            }
+          ]
+        },
+        {
+          "section_id": 9,
+          "timestamp": "04:28:14",
+          "text_en": "Nobody picks your hard thing for you. You pick it yourself. The other daughter tried many things: sports, crafts, and more.",
+          "translation_ar": "لا أحد يختار الشيء الصعب لك؛ أنت تختاره بنفسك. الابنة الأخرى جرّبت أشياء كثيرة: الرياضة والحرف اليدوية وغيرها.",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Does somebody pick your hard thing for you?",
+              "question_ar": "هل يختار لك شخص آخر الشيء الصعب؟",
+              "answer_en": "No, nobody picks your hard thing for you.",
+              "answer_ar": "لا، لا أحد يختاره لك."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Did the other daughter try one thing or many things?",
+              "question_ar": "هل جرّبت الابنة الأخرى شيئاً واحداً أم أشياء كثيرة؟",
+              "answer_en": "The other daughter tried many things.",
+              "answer_ar": "جرّبت أشياء كثيرة."
+            },
+            {
+              "type": "wh",
+              "question_en": "Who picks your hard thing?",
+              "question_ar": "من يختار الشيء الصعب الخاص بك؟",
+              "answer_en": "You pick it yourself.",
+              "answer_ar": "أنت تختاره بنفسك."
+            }
+          ]
+        },
+        {
+          "section_id": 10,
+          "timestamp": "04:29:55",
+          "text_en": "Each time she stayed until the natural stop. Then she found one she loved. She kept it.",
+          "translation_ar": "في كل مرة كانت تستمر حتى نقطة التوقف الطبيعية، ثم وجدت شيئاً أحبته، فاستمرت به.",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Did she stay until the natural stop?",
+              "question_ar": "هل بقيت حتى نقطة التوقف الطبيعية؟",
+              "answer_en": "Yes, each time she stayed until the natural stop.",
+              "answer_ar": "نعم، في كل مرة بقيت حتى نقطة التوقف الطبيعية."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Did she keep the thing she loved or quit it?",
+              "question_ar": "هل حافظت على ما أحبت أم تركته؟",
+              "answer_en": "She found one she loved. She kept it.",
+              "answer_ar": "حافظت على الشيء الذي أحبته."
+            },
+            {
+              "type": "wh",
+              "question_en": "What did she find?",
+              "question_ar": "ماذا وجدت؟",
+              "answer_en": "Then she found one she loved.",
+              "answer_ar": "وجدت شيئاً أحبته."
+            }
+          ]
+        },
+        {
+          "section_id": 11,
+          "timestamp": "04:31:32",
+          "text_en": "She chose it herself, so she wanted to practice it. Can you see the three parts working together? You do something hard. You do not stop on a bad day.",
+          "translation_ar": "اختارته بنفسها، لذلك أرادت التدرّب عليه. هل ترى كيف تعمل الأجزاء الثلاثة معاً؟ تفعل شيئاً صعباً، ولا تتوقف في يوم سيئ.",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Did she choose it herself?",
+              "question_ar": "هل اختارته بنفسها؟",
+              "answer_en": "Yes, she chose it herself.",
+              "answer_ar": "نعم، اختارته بنفسها."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Do you stop on a bad day or do you not stop?",
+              "question_ar": "هل تتوقف في يوم سيئ أم لا تتوقف؟",
+              "answer_en": "You do not stop on a bad day.",
+              "answer_ar": "لا تتوقف في يوم سيئ."
+            },
+            {
+              "type": "wh",
+              "question_en": "What can you see working together?",
+              "question_ar": "ماذا ترى يعمل معاً؟",
+              "answer_en": "The three parts working together.",
+              "answer_ar": "الأجزاء الثلاثة تعمل معاً."
+            }
+          ]
+        },
+        {
+          "section_id": 12,
+          "timestamp": "04:33:43",
+          "text_en": "You chose it, so the hard work feels like yours. Three parts, one short rule to keep: choose your hard thing; do not quit on a bad day.",
+          "translation_ar": "أنت اخترته، لذا تشعر أن هذا العمل الشاق ملكك. ثلاثة أجزاء في قاعدة واحدة قصيرة: اختر الشيء الصعب بنفسك، ولا تنسحب في يوم سيئ.",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Does the hard work feel like yours?",
+              "question_ar": "هل تشعر أن العمل الصعب ملكك؟",
+              "answer_en": "Yes, you chose it, so the hard work feels like yours.",
+              "answer_ar": "نعم، لأنك اخترته."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Is it one short rule or a long list?",
+              "question_ar": "هل هي قاعدة قصيرة واحدة أم قائمة طويلة؟",
+              "answer_en": "One short rule to keep.",
+              "answer_ar": "قاعدة قصيرة واحدة."
+            },
+            {
+              "type": "wh",
+              "question_en": "What is the rule?",
+              "question_ar": "ما هي القاعدة؟",
+              "answer_en": "Choose your hard thing. Do not quit on a bad day.",
+              "answer_ar": "اختر الشيء الصعب، ولا تنسحب في يوم سيئ."
+            }
+          ]
+        },
+        {
+          "section_id": 13,
+          "timestamp": "04:35:55",
+          "text_en": "Maybe your hard thing is English. Maybe it is speaking out loud. Choose it yourself. Want to change it? Wait for the end of the month.",
+          "translation_ar": "ربما يكون الشيء الصعب لك هو اللغة الإنجليزية، أو التحدث بصوت عالٍ. اختره بنفسك، وإن أردت تغييره فانتظر حتى نهاية الشهر.",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Is your hard thing maybe English?",
+              "question_ar": "هل قد يكون الشيء الصعب لك هو الإنجليزية؟",
+              "answer_en": "Yes, maybe your hard thing is English.",
+              "answer_ar": "نعم، ربما تكون الإنجليزية."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Do you wait for the end of the month or change it on a bad day?",
+              "question_ar": "هل تنتظر نهاية الشهر أم تغيره في يوم سيئ؟",
+              "answer_en": "Wait for the end of the month.",
+              "answer_ar": "انتظر نهاية الشهر."
+            },
+            {
+              "type": "wh",
+              "question_en": "Who chooses your hard thing?",
+              "question_ar": "من يختار الشيء الصعب الخاص بك؟",
+              "answer_en": "Choose it yourself.",
+              "answer_ar": "اختره بنفسك."
+            }
+          ]
+        },
+        {
+          "section_id": 14,
+          "timestamp": "04:37:47",
+          "text_en": "Some days will be bad. You will be tired and want to stop. On those days, remember the rule. Go back to it tomorrow.",
+          "translation_ar": "بعض الأيام ستكون سيئة، وستكون متعباً وترغب في التوقف. في تلك الأيام تذكّر القاعدة، وارجع للمحاولة غداً.",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Will some days be bad?",
+              "question_ar": "هل ستكون بعض الأيام سيئة؟",
+              "answer_en": "Yes, some days will be bad.",
+              "answer_ar": "نعم، بعض الأيام ستكون سيئة."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Will you be tired or happy on those days?",
+              "question_ar": "هل ستكون متعباً أم سعيداً في تلك الأيام؟",
+              "answer_en": "You will be tired and want to stop.",
+              "answer_ar": "ستكون متعباً وترغب في التوقف."
+            },
+            {
+              "type": "wh",
+              "question_en": "What do you remember on those days?",
+              "question_ar": "ماذا تتذكر في تلك الأيام؟",
+              "answer_en": "On those days, remember the rule.",
+              "answer_ar": "في تلك الأيام، تذكّر القاعدة."
+            }
+          ]
+        }
+      ],
+      "grammar_focus": {
+        "topic": "Possessive Adjectives (my / your / his / her / their)",
+        "explanation_ar": "تدرّبنا في هذه القصة على صفات الملكية (her / his / their) التي تُستخدم قبل الأسماء.",
+        "examples": [
+          "Angela Duckworth made it for her family.",
+          "Their rule has three parts.",
+          "The mother's hard thing is her research.",
+          "The father's hard thing is his work."
+        ]
+      }
+    },
+    {
+      "id": 9,
+      "level": "A0",
+      "title_en": "The Blue Stone",
+      "title_ar": "الحجر الأزرق",
+      "book_title": "Influence",
+      "book_author": "Robert B. Cialdini",
+      "video_start": "04:41:23",
+      "video_end": "05:09:00",
+      "words_practiced_in_video": 36,
+      "vocabulary": [
+        {
+          "word": "price",
+          "translation_ar": "سعر"
+        },
+        {
+          "word": "look",
+          "translation_ar": "ينظر"
+        },
+        {
+          "word": "worker",
+          "translation_ar": "عامل / موظف"
+        },
+        {
+          "word": "note",
+          "translation_ar": "ملاحظة"
+        },
+        {
+          "word": "cut",
+          "translation_ar": "يخفض / يقطع"
+        },
+        {
+          "word": "half",
+          "translation_ar": "نصف"
+        },
+        {
+          "word": "blue",
+          "translation_ar": "أزرق"
+        },
+        {
+          "word": "time",
+          "translation_ar": "وقت"
+        },
+        {
+          "word": "trip",
+          "translation_ar": "رحلة"
+        },
+        {
+          "word": "double",
+          "translation_ar": "يضاعف"
+        }
+      ],
+      "sections": [
+        {
+          "section_id": 1,
+          "timestamp": "04:42:00",
+          "text_en": "Look at this blue stone. It is called turquoise. A woman had a jewelry shop in Arizona in America.",
+          "translation_ar": "انظر إلى هذا الحجر الأزرق، إنه يُسمى الفيروز. كانت هناك امرأة تملك متجر مجوهرات في أريزونا بأمريكا.",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Is this blue stone called turquoise?",
+              "question_ar": "هل يُسمى هذا الحجر الأزرق الفيروز؟",
+              "answer_en": "Yes, this blue stone is called turquoise.",
+              "answer_ar": "نعم، يُسمى الفيروز."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Is this stone blue or red?",
+              "question_ar": "هل هذا الحجر أزرق أم أحمر؟",
+              "answer_en": "This stone is blue. It is called turquoise.",
+              "answer_ar": "هذا الحجر أزرق ويُسمى الفيروز."
+            },
+            {
+              "type": "wh",
+              "question_en": "Where was the woman's shop?",
+              "question_ar": "أين كان متجر المرأة؟",
+              "answer_en": "Her shop was in Arizona in America.",
+              "answer_ar": "كان متجرها في أريزونا بأمريكا."
+            }
+          ]
+        },
+        {
+          "section_id": 2,
+          "timestamp": "04:44:07",
+          "text_en": "It was the busy season. Many visitors came to her shop every day. She had some beautiful turquoise jewelry. These blue pieces were good quality.",
+          "translation_ar": "كان موسم الذروة المزدحم، وكان كثير من الزوار يأتون إلى متجرها يومياً. كانت لديها مجوهرات فيروز جميلة ذات جودة عالية.",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Did many visitors come to her shop?",
+              "question_ar": "هل جاء زوار كثيرون إلى متجرها؟",
+              "answer_en": "Yes, many visitors came to her shop every day.",
+              "answer_ar": "نعم، جاء كثير من الزوار يومياً."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Were these blue pieces good or bad quality?",
+              "question_ar": "هل كانت هذه القطع الزرقاء ذات جودة عالية أم سيئة؟",
+              "answer_en": "These blue pieces were good quality.",
+              "answer_ar": "كانت ذات جودة عالية."
+            },
+            {
+              "type": "wh",
+              "question_en": "What did she have in her shop?",
+              "question_ar": "ماذا كان لديها في متجرها؟",
+              "answer_en": "She had some beautiful turquoise jewelry.",
+              "answer_ar": "كانت لديها مجوهرات فيروز جميلة."
+            }
+          ]
+        },
+        {
+          "section_id": 3,
+          "timestamp": "04:46:04",
+          "text_en": "The price was fair, but nobody bought it — not one piece. She moved it to the middle of the shop. Everyone could see it. Nothing.",
+          "translation_ar": "كان السعر عادلاً، لكن لم يشترِها أحد — ولا قطعة واحدة. نقلتها إلى وسط المتجر ليراها الجميع، ومع ذلك لم يحدث شيء.",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Was the price fair?",
+              "question_ar": "هل كان السعر عادلاً؟",
+              "answer_en": "Yes, the price was fair.",
+              "answer_ar": "نعم، كان السعر عادلاً."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Did many people buy it or nobody?",
+              "question_ar": "هل اشتراها كثيرون أم لم يشترِها أحد؟",
+              "answer_en": "Nobody bought it, not one piece.",
+              "answer_ar": "لم يشترِها أحد."
+            },
+            {
+              "type": "wh",
+              "question_en": "Where did she move it?",
+              "question_ar": "أين نقلتها؟",
+              "answer_en": "She moved it to the middle of the shop.",
+              "answer_ar": "نقلتها إلى وسط المتجر."
+            }
+          ]
+        },
+        {
+          "section_id": 4,
+          "timestamp": "04:48:00",
+          "text_en": "She asked her workers to show it to everyone. Still nothing. Then she had to go away on a short trip.",
+          "translation_ar": "طلبت من عمالها عرضها على الجميع، ولا يزال لا يوجد مبيعات. ثم اضطرت للسفر في رحلة قصيرة.",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Did her workers show it to everyone?",
+              "question_ar": "هل عرضها عمالها على الجميع؟",
+              "answer_en": "Yes, she asked her workers to show it to everyone.",
+              "answer_ar": "نعم، طلبت منهم عرضها على الجميع."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Was it a short trip or a long trip?",
+              "question_ar": "هل كانت رحلة قصيرة أم طويلة؟",
+              "answer_en": "It was a short trip.",
+              "answer_ar": "كانت رحلة قصيرة."
+            },
+            {
+              "type": "wh",
+              "question_en": "What did she have to do?",
+              "question_ar": "ماذا اضطرت أن تفعل؟",
+              "answer_en": "She had to go away on a short trip.",
+              "answer_ar": "اضطرت للسفر في رحلة قصيرة."
+            }
+          ]
+        },
+        {
+          "section_id": 5,
+          "timestamp": "04:49:40",
+          "text_en": "Before that trip, she wrote a note for a worker. In that note, she wanted to cut the price in half.",
+          "translation_ar": "قبل تلك الرحلة، كتبت ملاحظة لأحد الموظفين؛ أرادت فيها تخفيض السعر إلى النصف.",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Did she write a note before that trip?",
+              "question_ar": "هل كتبت ملاحظة قبل تلك الرحلة؟",
+              "answer_en": "Yes, before that trip she wrote a note for a worker.",
+              "answer_ar": "نعم، كتبت ملاحظة لموظف قبل الرحلة."
+            },
+            {
+              "type": "either_or",
+              "question_en": "In that note, did she want to cut the price or double it?",
+              "question_ar": "هل أرادت تخفيض السعر أم مضاعفته في الملاحظة؟",
+              "answer_en": "In that note, she wanted to cut the price in half.",
+              "answer_ar": "أرادت تخفيض السعر إلى النصف."
+            },
+            {
+              "type": "wh",
+              "question_en": "Who was that note for?",
+              "question_ar": "لمن كانت تلك الملاحظة؟",
+              "answer_en": "That note was for a worker.",
+              "answer_ar": "كانت لأحد العمال."
+            }
+          ]
+        },
+        {
+          "section_id": 6,
+          "timestamp": "04:51:25",
+          "text_en": "A few days later, she came back. She looked at the shelf. It was empty! Every piece of turquoise was sold. Stop here: what do you think happened?",
+          "translation_ar": "بعد بضعة أيام عادت، ونظرت إلى الرف، فكان فارغاً! بيعت كل قطعة فيروز. توقف هنا: ما الذي تعتقد أنه حدث؟",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Was the shelf full?",
+              "question_ar": "هل كان الرف ممتلئاً؟",
+              "answer_en": "No, the shelf was empty.",
+              "answer_ar": "لا، كان الرف فارغاً."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Did she look at the shelf or at the door?",
+              "question_ar": "هل نظرت إلى الرف أم إلى الباب؟",
+              "answer_en": "She looked at the shelf.",
+              "answer_ar": "نظرت إلى الرف."
+            },
+            {
+              "type": "wh",
+              "question_en": "What happened to the turquoise?",
+              "question_ar": "ماذا حدث للفيروز؟",
+              "answer_en": "Every piece of turquoise was sold.",
+              "answer_ar": "بيعت كل قطعة من الفيروز."
+            }
+          ]
+        },
+        {
+          "section_id": 7,
+          "timestamp": "04:53:30",
+          "text_en": "Maybe you think: \"Of course! It was cheap now, half price.\" That is the easy answer. It is wrong. The worker read the note badly.",
+          "translation_ar": "ربما تقول: «طبعاً! أصبحت رخيصة الآن بنصف السعر». هذه هي الإجابة السهلة، لكنها خاطئة! العامل قرأ الملاحظة بشكل خاطئ.",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Is that easy answer right?",
+              "question_ar": "هل هذه الإجابة السهلة صحيحة؟",
+              "answer_en": "No, that is the easy answer. It is wrong.",
+              "answer_ar": "لا، إنها خاطئة."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Did the worker read the note well or badly?",
+              "question_ar": "هل قرأ العامل الملاحظة جيداً أم بشكل خاطئ؟",
+              "answer_en": "The worker read the note badly.",
+              "answer_ar": "قرأها بشكل خاطئ."
+            },
+            {
+              "type": "wh",
+              "question_en": "What was the easy answer?",
+              "question_ar": "ما كانت الإجابة السهلة؟",
+              "answer_en": "The easy answer was: it was cheap now, half price.",
+              "answer_ar": "أنها أصبحت رخيصة بنصف السعر."
+            }
+          ]
+        },
+        {
+          "section_id": 8,
+          "timestamp": "04:55:35",
+          "text_en": "The worker did not cut the price. The worker doubled it! Now it cost double the old price — and it all sold.",
+          "translation_ar": "لم يخفض العامل السعر، بل ضاعفه! أصبح السعر ضعف السعر القديم — ومع ذلك بيعت كلها!",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Did the worker cut the price?",
+              "question_ar": "هل خفّض العامل السعر؟",
+              "answer_en": "No, the worker did not cut the price. The worker doubled it.",
+              "answer_ar": "لا، بل ضاعف السعر."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Did it cost half or double the old price?",
+              "question_ar": "هل كلفت نصف أم ضعف السعر القديم؟",
+              "answer_en": "It cost double the old price.",
+              "answer_ar": "كلفت ضعف السعر القديم."
+            },
+            {
+              "type": "wh",
+              "question_en": "What happened at double the price?",
+              "question_ar": "ماذا حدث عندما تضاعف السعر؟",
+              "answer_en": "At double the price, it all sold.",
+              "answer_ar": "بيعت كلها."
+            }
+          ]
+        },
+        {
+          "section_id": 9,
+          "timestamp": "04:57:41",
+          "text_en": "So why? Those visitors had money. They did not know much about turquoise. They wanted good jewelry, so they used a simple rule.",
+          "translation_ar": "لماذا؟ أولئك الزوار كان لديهم مال، لكنهم لم يعرفوا الكثير عن الفيروز. أرادوا مجوهرات جيدة، فاستخدموا قاعدة بسيطة.",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Did those visitors have money?",
+              "question_ar": "هل كان لدى أولئك الزوار مال؟",
+              "answer_en": "Yes, those visitors had money.",
+              "answer_ar": "نعم، كان لديهم مال."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Did those visitors know much or little about turquoise?",
+              "question_ar": "هل عرفوا الكثير أم القليل عن الفيروز؟",
+              "answer_en": "Those visitors did not know much about turquoise.",
+              "answer_ar": "لم يعرفوا الكثير عن الفيروز."
+            },
+            {
+              "type": "wh",
+              "question_en": "What did they use?",
+              "question_ar": "ماذا استخدموا؟",
+              "answer_en": "They used a simple rule.",
+              "answer_ar": "استخدموا قاعدة بسيطة."
+            }
+          ]
+        },
+        {
+          "section_id": 10,
+          "timestamp": "04:59:30",
+          "text_en": "The rule was: a high price means good quality. Most of the time, this rule helps us. It saves time.",
+          "translation_ar": "القاعدة كانت: السعر المرتفع يعني جودة عالية. في أغلب الأوقات تساعدنا هذه القاعدة وتوفر الوقت.",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Does this rule help us most of the time?",
+              "question_ar": "هل تساعدنا هذه القاعدة في أغلب الأوقات؟",
+              "answer_en": "Yes, most of the time this rule helps us.",
+              "answer_ar": "نعم، تساعدنا في أغلب الأوقات."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Does this rule save time or money?",
+              "question_ar": "هل توفر هذه القاعدة الوقت أم المال؟",
+              "answer_en": "This rule saves time.",
+              "answer_ar": "توفر الوقت."
+            },
+            {
+              "type": "wh",
+              "question_en": "What was the rule?",
+              "question_ar": "ما كانت القاعدة؟",
+              "answer_en": "The rule was: a high price means good quality.",
+              "answer_ar": "السعر المرتفع يعني جودة عالية."
+            }
+          ]
+        },
+        {
+          "section_id": 11,
+          "timestamp": "05:01:10",
+          "text_en": "This time, the rule fooled them. People often judge a thing by its price. They look at the number; they do not look closely at the thing. A higher price feels safe, but it does not always mean better.",
+          "translation_ar": "هذه المرة خدعتهم القاعدة. غالباً ما يحكم الناس على الشيء من سعره؛ ينظرون إلى الرقم ولا يفحصون الشيء نفسه جيداً. السعر الأعلى يعطي شعوراً بالأمان، لكنه لا يعني دائماً أنه الأفضل.",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Did the rule help them this time?",
+              "question_ar": "هل ساعدتهم القاعدة هذه المرة؟",
+              "answer_en": "No, this time the rule fooled them.",
+              "answer_ar": "لا، هذه المرة خدعتهم."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Do they look at the number or at the thing?",
+              "question_ar": "هل ينظرون إلى الرقم أم إلى الشيء نفسه؟",
+              "answer_en": "They look at the number.",
+              "answer_ar": "ينظرون إلى الرقم."
+            },
+            {
+              "type": "wh",
+              "question_en": "How does a higher price feel?",
+              "question_ar": "بماذا يشعر المرء تجاه السعر الأعلى؟",
+              "answer_en": "A higher price feels safe.",
+              "answer_ar": "يعطي شعوراً بالأمان."
+            }
+          ]
+        },
+        {
+          "section_id": 12,
+          "timestamp": "05:04:32",
+          "text_en": "This happens with English books, apps, and courses too. So do not look only at the price; look at what it does.",
+          "translation_ar": "هذا يحدث مع كتب وتطبيقات ودورات الإنجليزية أيضاً. لذلك لا تنظر فقط إلى السعر، بل انظر إلى الفائدة التي يقدمها.",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Does this happen with English courses too?",
+              "question_ar": "هل يحدث هذا مع دورات الإنجليزية أيضاً؟",
+              "answer_en": "Yes, this happens with English books, apps, and courses too.",
+              "answer_ar": "نعم، يحدث مع الكتب والتطبيقات والدورات أيضاً."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Do you look only at the price or at what it does?",
+              "question_ar": "هل تنظر فقط إلى السعر أم إلى ما يقدمه؟",
+              "answer_en": "Do not look only at the price; look at what it does.",
+              "answer_ar": "انظر إلى ما يقدمه، لا إلى السعر فقط."
+            },
+            {
+              "type": "wh",
+              "question_en": "What should you look at?",
+              "question_ar": "إلى ماذا يجب أن تنظر؟",
+              "answer_en": "Look at what it does.",
+              "answer_ar": "انظر إلى الفائدة التي يقدمها."
+            }
+          ]
+        },
+        {
+          "section_id": 13,
+          "timestamp": "05:06:22",
+          "text_en": "Before you pay, try one page or one lesson. Then decide: \"Will this make my English better?\"",
+          "translation_ar": "قبل أن تدفع، جرّب صفحة واحدة أو درساً واحداً، ثم قرّر: «هل سيجعل هذا لغتي الإنجليزية أفضل؟»",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Do you try one lesson before you pay?",
+              "question_ar": "هل تجرب درساً واحداً قبل أن تدفع؟",
+              "answer_en": "Yes, before you pay try one page or one lesson.",
+              "answer_ar": "نعم، جرّب صفحة واحدة أو درساً واحداً."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Do you try one page or 10 pages?",
+              "question_ar": "هل تجرب صفحة واحدة أم 10 صفحات؟",
+              "answer_en": "Try one page or one lesson.",
+              "answer_ar": "جرّب صفحة واحدة أو درساً واحداً."
+            },
+            {
+              "type": "wh",
+              "question_en": "What do you decide?",
+              "question_ar": "ماذا تقرر؟",
+              "answer_en": "Decide: Will this make my English better?",
+              "answer_ar": "قرر: هل سيجعل هذا إنجليزيتي أفضل؟"
+            }
+          ]
+        }
+      ],
+      "grammar_focus": {
+        "topic": "this / that / these / those (Demonstratives)",
+        "explanation_ar": "تدرّبنا في هذه القصة على أسماء الإشارة للقريب والبعيد، مفرداً وجمعاً.",
+        "examples": [
+          "Look at this blue stone.",
+          "These blue pieces were good quality.",
+          "Before that trip, she wrote a note for a worker.",
+          "In that note, she wanted to cut the price in half."
+        ]
+      }
+    },
+    {
+      "id": 10,
+      "level": "A0",
+      "title_en": "The Left Hand",
+      "title_ar": "اليد اليسرى",
+      "book_title": "The Art of Learning",
+      "book_author": "Josh Waitzkin",
+      "video_start": "05:10:03",
+      "video_end": "05:37:02",
+      "words_practiced_in_video": 312,
+      "vocabulary": [
+        {
+          "word": "hand",
+          "translation_ar": "يد"
+        },
+        {
+          "word": "left",
+          "translation_ar": "يسار"
+        },
+        {
+          "word": "right",
+          "translation_ar": "يمين"
+        },
+        {
+          "word": "doctor",
+          "translation_ar": "طبيب"
+        },
+        {
+          "word": "weak",
+          "translation_ar": "ضعيف"
+        },
+        {
+          "word": "side",
+          "translation_ar": "جانب"
+        },
+        {
+          "word": "learn",
+          "translation_ar": "يتعلّم"
+        },
+        {
+          "word": "strong",
+          "translation_ar": "قوي"
+        },
+        {
+          "word": "champion",
+          "translation_ar": "بطل"
+        },
+        {
+          "word": "crack",
+          "translation_ar": "صوت كسر / طقطقة"
+        }
+      ],
+      "sections": [
+        {
+          "section_id": 1,
+          "timestamp": "05:10:40",
+          "text_en": "He hears it in the middle of a match: crack! His name is Josh Waitzkin. He has a broken right hand.",
+          "translation_ar": "سمع الصوت في منتصف المباراة: طق! اسمه جوش وايتزكين، وأصيبت يده اليمنى بكسر.",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Does he hear a crack in the middle of a match?",
+              "question_ar": "هل سمع صوت كسر في منتصف المباراة؟",
+              "answer_en": "Yes, he hears it in the middle of a match.",
+              "answer_ar": "نعم، سمعه في منتصف المباراة."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Does he have a broken right hand or left hand?",
+              "question_ar": "هل كُسرت يده اليمنى أم اليسرى؟",
+              "answer_en": "He has a broken right hand.",
+              "answer_ar": "كُسرت يده اليمنى."
+            },
+            {
+              "type": "wh",
+              "question_en": "What is his name?",
+              "question_ar": "ما اسمه؟",
+              "answer_en": "His name is Josh Waitzkin.",
+              "answer_ar": "اسمه جوش وايتزكين."
+            }
+          ]
+        },
+        {
+          "section_id": 2,
+          "timestamp": "05:12:40",
+          "text_en": "His book The Art of Learning tells the story of this day. As a boy, he was a chess champion. Now he does a sport called push hands.",
+          "translation_ar": "يروي كتابه «فن التعلّم» قصة هذا اليوم. عندما كان طفلاً كان بطل شطرنج، والآن يمارس رياضة تُسمى «دفع الأيدي» (Push Hands).",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Was he a chess champion as a boy?",
+              "question_ar": "هل كان بطل شطرنج عندما كان طفلاً؟",
+              "answer_en": "Yes, as a boy he was a chess champion.",
+              "answer_ar": "نعم، كان بطل شطرنج في صغره."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Does he do a sport now or only chess?",
+              "question_ar": "هل يمارس رياضة الآن أم الشطرنج فقط؟",
+              "answer_en": "Now he does a sport called push hands.",
+              "answer_ar": "الآن يمارس رياضة تُسمى دفع الأيدي."
+            },
+            {
+              "type": "wh",
+              "question_en": "What does his book tell?",
+              "question_ar": "ماذا يروي كتابه؟",
+              "answer_en": "His book tells the story of this day.",
+              "answer_ar": "يروي قصة هذا اليوم."
+            }
+          ]
+        },
+        {
+          "section_id": 3,
+          "timestamp": "05:14:35",
+          "text_en": "In this sport, two people push; each one tries to make the other lose balance. He is the national champion. The next national contest is in seven weeks.",
+          "translation_ar": "في هذه الرياضة، يدفع شخصان بعضهما ويحاول كل واحد أن يفقد الآخر توازنه. هو البطل الوطني، والبطولة الوطنية القادمة بعد سبعة أسابيع.",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Is he the national champion?",
+              "question_ar": "هل هو البطل الوطني؟",
+              "answer_en": "Yes, he is the national champion.",
+              "answer_ar": "نعم، هو البطل الوطني."
+            },
+            {
+              "type": "either_or",
+              "question_en": "In this sport, do two people push or run?",
+              "question_ar": "في هذه الرياضة، هل يدفع الشخصان أم يركضان؟",
+              "answer_en": "In this sport, two people push.",
+              "answer_ar": "شخصان يدفعان بعضهما."
+            },
+            {
+              "type": "wh",
+              "question_en": "When is the next national contest?",
+              "question_ar": "متى ستُقام البطولة الوطنية القادمة؟",
+              "answer_en": "The next national contest is in seven weeks.",
+              "answer_ar": "بعد سبعة أسابيع."
+            }
+          ]
+        },
+        {
+          "section_id": 4,
+          "timestamp": "05:16:41",
+          "text_en": "Seven weeks left. He goes to the doctor. The doctor looks at pictures of the bone. The news is bad.",
+          "translation_ar": "بقي سبعة أسابيع. يذهب إلى الطبيب، فينظر الطبيب إلى صور العظم (الأشعة). الأخبار سيئة.",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Is the news good?",
+              "question_ar": "هل الأخبار جيدة؟",
+              "answer_en": "No, the news is bad.",
+              "answer_ar": "لا، الأخبار سيئة."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Does he go to the doctor or to his teacher?",
+              "question_ar": "هل يذهب إلى الطبيب أم إلى معلمه؟",
+              "answer_en": "He goes to the doctor.",
+              "answer_ar": "يذهب إلى الطبيب."
+            },
+            {
+              "type": "wh",
+              "question_en": "What does the doctor look at?",
+              "question_ar": "إلى ماذا ينظر الطبيب؟",
+              "answer_en": "The doctor looks at pictures of the bone.",
+              "answer_ar": "ينظر إلى صور العظم."
+            }
+          ]
+        },
+        {
+          "section_id": 5,
+          "timestamp": "05:18:22",
+          "text_en": "The doctor says no: he cannot compete in the big contest. What would you do? Stay at home? Wait for your hand?",
+          "translation_ar": "يقول الطبيب لا: لا يمكنك المشاركة في البطولة الكبيرة. ماذا كنت ستفعل؟ تبقى في البيت وتنتظر شفاء يدك؟",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Does the doctor say yes?",
+              "question_ar": "هل يقول الطبيب نعم؟",
+              "answer_en": "No, the doctor says no.",
+              "answer_ar": "لا، الطبيب يقول لا."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Can he compete in the big contest or not?",
+              "question_ar": "هل يستطيع المنافسة في البطولة الكبيرة أم لا؟",
+              "answer_en": "He cannot compete in the big contest.",
+              "answer_ar": "لا يستطيع المنافسة."
+            },
+            {
+              "type": "wh",
+              "question_en": "Who says he cannot compete?",
+              "question_ar": "من يقول إنه لا يستطيع المنافسة؟",
+              "answer_en": "The doctor says he cannot compete in the big contest.",
+              "answer_ar": "الطبيب يقول إنه لا يستطيع المنافسة."
+            }
+          ]
+        },
+        {
+          "section_id": 6,
+          "timestamp": "05:20:18",
+          "text_en": "He gets a cast on his arm. The next day, he trains again. He keeps his right hand behind him. He trains slowly with friends.",
+          "translation_ar": "يضع جبيرة على ذراعه، وفي اليوم التالي يعود للتدريب! يُبقي يده اليمنى خلف ظهره، ويتدرّب ببطء مع أصدقائه.",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Does he train again the next day?",
+              "question_ar": "هل يتدرّب مجدداً في اليوم التالي؟",
+              "answer_en": "Yes, the next day he trains again.",
+              "answer_ar": "نعم، في اليوم التالي يتدرّب مجدداً."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Does he train fast or slowly?",
+              "question_ar": "هل يتدرّب بسرعة أم ببطء؟",
+              "answer_en": "He trains slowly with friends.",
+              "answer_ar": "يتدرّب ببطء مع أصدقائه."
+            },
+            {
+              "type": "wh",
+              "question_en": "Where does he keep his right hand?",
+              "question_ar": "أين يُبقي يده اليمنى؟",
+              "answer_en": "He keeps his right hand behind him.",
+              "answer_ar": "يُبقيها خلف ظهره."
+            }
+          ]
+        },
+        {
+          "section_id": 7,
+          "timestamp": "05:22:15",
+          "text_en": "Now he has only one hand — his left hand. It is his weak hand. Every day, his left hand learns something new.",
+          "translation_ar": "الآن لديه يد واحدة فقط — يده اليسرى، وهي يده الضعيفة. لكن كل يوم تتعلّم يده اليسرى شيئاً جديداً.",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Does he have two hands now?",
+              "question_ar": "هل لديه يدان الآن؟",
+              "answer_en": "No, now he has only one hand, his left hand.",
+              "answer_ar": "لا، الآن لديه يد واحدة فقط، اليسرى."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Is his left hand his strong hand or his weak hand?",
+              "question_ar": "هل يده اليسرى قوية أم ضعيفة؟",
+              "answer_en": "His left hand is his weak hand.",
+              "answer_ar": "يده اليسرى هي يده الضعيفة."
+            },
+            {
+              "type": "wh",
+              "question_en": "What does his left hand learn every day?",
+              "question_ar": "ماذا تتعلّم يده اليسرى كل يوم؟",
+              "answer_en": "Every day his left hand learns something new.",
+              "answer_ar": "كل يوم تتعلّم شيئاً جديداً."
+            }
+          ]
+        },
+        {
+          "section_id": 8,
+          "timestamp": "05:24:10",
+          "text_en": "It learns to stop a push. It learns to move a big man. It even learns to eat with chopsticks.",
+          "translation_ar": "تتعلم كيف توقف دفعة، وكيف تحرّك رجلاً كبيراً، وحتى كيف تأكل بعيدان الطعام!",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Does his left hand learn to eat with chopsticks?",
+              "question_ar": "هل تتعلّم يده اليسرى الأكل بعيدان الطعام؟",
+              "answer_en": "Yes, it even learns to eat with chopsticks.",
+              "answer_ar": "نعم، تتعلّم حتى الأكل بعيدان الطعام."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Does it learn to move a big man or a small man?",
+              "question_ar": "هل تتعلّم تحريك رجل كبير أم رجل صغير؟",
+              "answer_en": "It learns to move a big man.",
+              "answer_ar": "تتعلّم تحريك رجل كبير."
+            },
+            {
+              "type": "wh",
+              "question_en": "What does it learn to stop?",
+              "question_ar": "ماذا تتعلّم أن توقف؟",
+              "answer_en": "It learns to stop a push.",
+              "answer_ar": "تتعلّم أن توقف دفعة."
+            }
+          ]
+        },
+        {
+          "section_id": 9,
+          "timestamp": "05:26:06",
+          "text_en": "Five weeks left. His teacher gives him harder partners. They have two hands; he has one. They want to beat him. At first, it is very hard.",
+          "translation_ar": "بقي خمسة أسابيع. يعطيه معلمه خصوماً أصعب: لديهم يدان وهو لديه واحدة، ويريدون هزيمته. في البداية يكون الأمر صعباً جداً.",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Do his new partners have two hands?",
+              "question_ar": "هل لدى خصومه الجدد يدان؟",
+              "answer_en": "Yes, they have two hands; he has one.",
+              "answer_ar": "نعم، لديهم يدان وهو لديه واحدة."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Does his teacher give him easier or harder partners?",
+              "question_ar": "هل يعطيه معلمه خصوماً أسهل أم أصعب؟",
+              "answer_en": "His teacher gives him harder partners.",
+              "answer_ar": "يعطيه خصوماً أصعب."
+            },
+            {
+              "type": "wh",
+              "question_en": "How many weeks are left?",
+              "question_ar": "كم أسبوعاً بقي؟",
+              "answer_en": "Five weeks are left.",
+              "answer_ar": "بقي خمسة أسابيع."
+            }
+          ]
+        },
+        {
+          "section_id": 10,
+          "timestamp": "05:28:11",
+          "text_en": "Then something strange happens: his one hand can stop their two hands. His goal changes. Before, he only wanted his old hand back.",
+          "translation_ar": "ثم يحدث شيء غريب: يده الواحدة تستطيع إيقاف يديْهم! يتغير هدفه؛ في السابق كان يريد فقط عودة يده القديمة.",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Can his one hand stop their two hands?",
+              "question_ar": "هل تستطيع يده الواحدة إيقاف أيديهم الاثنتين؟",
+              "answer_en": "Yes, his one hand can stop their two hands.",
+              "answer_ar": "نعم، تستطيع ذلك."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Before, did he want his old hand or a new one?",
+              "question_ar": "في السابق، هل أراد يده القديمة أم يداً جديدة؟",
+              "answer_en": "Before, he only wanted his old hand back.",
+              "answer_ar": "كان يريد فقط عودة يده القديمة."
+            },
+            {
+              "type": "wh",
+              "question_en": "What changes?",
+              "question_ar": "ما الذي يتغير؟",
+              "answer_en": "His goal changes.",
+              "answer_ar": "هدفه يتغير."
+            }
+          ]
+        },
+        {
+          "section_id": 11,
+          "timestamp": "05:30:18",
+          "text_en": "Now he wants something new: a strong left hand. Four days left. The doctor looks again. The bone is fine.",
+          "translation_ar": "الآن يريد شيئاً جديداً: يداً يسرى قوية. بقي أربعة أيام، يفحص الطبيب العظم مرة أخرى، فيجد أن العظم سليم.",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Does he want a strong left hand now?",
+              "question_ar": "هل يريد يداً يسرى قوية الآن؟",
+              "answer_en": "Yes, now he wants a strong left hand.",
+              "answer_ar": "نعم، يريد يداً يسرى قوية."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Is the bone fine or still broken?",
+              "question_ar": "هل العظم سليم أم ما زال مكسوراً؟",
+              "answer_en": "The bone is fine.",
+              "answer_ar": "العظم سليم."
+            },
+            {
+              "type": "wh",
+              "question_en": "How many days are left?",
+              "question_ar": "كم يوماً بقي؟",
+              "answer_en": "Four days are left.",
+              "answer_ar": "بقي أربعة أيام."
+            }
+          ]
+        },
+        {
+          "section_id": 12,
+          "timestamp": "05:32:03",
+          "text_en": "On the big day, he has a strong left hand. He wins! The broken hand took something from him. It also gave him something.",
+          "translation_ar": "في اليوم الكبير، كانت لديه يد يسرى قوية — وفاز بالبطولة! اليد المكسورة أخذت منه شيئاً، لكنها أعطته شيئاً أيضاً.",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Does he win?",
+              "question_ar": "هل فاز؟",
+              "answer_en": "Yes, he wins.",
+              "answer_ar": "نعم، فاز."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Is his left hand strong or weak on the big day?",
+              "question_ar": "هل كانت يده اليسرى قوية أم ضعيفة في اليوم الكبير؟",
+              "answer_en": "On the big day, he has a strong left hand.",
+              "answer_ar": "كانت قوية."
+            },
+            {
+              "type": "wh",
+              "question_en": "What did the broken hand do?",
+              "question_ar": "ماذا فعلت اليد المكسورة؟",
+              "answer_en": "The broken hand took something from him; it also gave him something.",
+              "answer_ar": "أخذت منه شيئاً وأعطته شيئاً أيضاً."
+            }
+          ]
+        },
+        {
+          "section_id": 13,
+          "timestamp": "05:34:07",
+          "text_en": "Maybe a problem closes your easy road. Then your weak side can grow. You have a left hand in English too: speaking, writing, listening. This week, which weak side will you train?",
+          "translation_ar": "ربما تغلق مشكلة ما طريقك السهل، عندها ينمو جانبك الضعيف. لديك «يد يسرى» في الإنجليزية أيضاً: التحدث، الكتابة، أو الاستماع. هذا الأسبوع، أي جانب ضعيف ستدرّبه؟",
+          "qa": [
+            {
+              "type": "yes_no",
+              "question_en": "Do you have a left hand in English too?",
+              "question_ar": "هل لديك يد يسرى في الإنجليزية أيضاً؟",
+              "answer_en": "Yes, you have a left hand in English too.",
+              "answer_ar": "نعم، لديك يد يسرى في الإنجليزية أيضاً."
+            },
+            {
+              "type": "either_or",
+              "question_en": "Can your weak side grow or does it stay weak?",
+              "question_ar": "هل يمكن لجانبك الضعيف أن ينمو أم يبقى ضعيفاً؟",
+              "answer_en": "Your weak side can grow.",
+              "answer_ar": "يمكن لجانبك الضعيف أن ينمو."
+            },
+            {
+              "type": "wh",
+              "question_en": "Which weak side will you train this week?",
+              "question_ar": "أي جانب ضعيف ستدرّبه هذا الأسبوع؟",
+              "answer_en": "This week, I will train my weak side.",
+              "answer_ar": "هذا الأسبوع سأتدرّب على جانبي الضعيف."
+            }
+          ]
+        }
+      ],
+      "grammar_focus": {
+        "topic": "have / has",
+        "explanation_ar": "تدرّبنا في هذه القصة على استخدام (has) مع المفرد الغائب و(have) مع الجمع وباقي الضمائر للتعبير عن الملكية.",
+        "examples": [
+          "He has a broken right hand.",
+          "Now he has only one hand, his left hand.",
+          "They have two hands; he has one."
+        ]
+      }
+    }
+  ]
+}
